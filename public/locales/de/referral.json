@@ -1,0 +1,34 @@
+{
+    "referral-main-title": "Empfehlungsprogramm",
+    "referral-your-stats": "Ihre Empfehlungsstatistiken",
+    "referral-stats-description": "Verfolgen Sie Ihren Fortschritt und Ihre Einnahmen",
+    "referral-referred": "Empfohlene",
+    "referral-earned": "Verdient",
+    "referral-pending": "Ausstehend",
+    "referral-available": "Verfügbar",
+    "referral-progress-text": "{current} von {needed} Empfehlungen bis zur nächsten Belohnung",
+    
+    "referral-your-link": "Ihr Empfehlungslink",
+    "referral-share-facebook": "Auf Facebook teilen",
+    "referral-share-twitter": "Auf Twitter teilen",
+    "referral-share-linkedin": "Auf LinkedIn teilen",
+    "referral-share-email": "Per E-Mail teilen",
+    
+    "referral-how-it-works": "Wie es funktioniert",
+    "referral-step-one-title": "Teilen Sie Ihren Link",
+    "referral-step-one-description": "Teilen Sie Ihren einzigartigen Empfehlungslink mit Freunden",
+    "referral-step-two-title": "Sie melden sich an",
+    "referral-step-two-description": "Ihre Freunde melden sich mit Ihrem Link an",
+    "referral-step-three-title": "Sie erhalten beide Belohnungen",
+    "referral-step-three-description": "Erhalten Sie Belohnungen, wenn sie qualifizierende Aktionen abschließen",
+    
+    "referral-rewards-title": "Belohnungsstufen",
+    "referral-reward-one-title": "Starter Belohnung",
+    "referral-reward-one-description": "Verdienen Sie eine Belohnung, wenn Sie 5 Freunde werben",
+    "referral-reward-two-title": "Bonus Belohnung",
+    "referral-reward-two-description": "Verdienen Sie eine Belohnung, wenn Sie 10 Freunde werben",
+    "referral-reward-three-title": "Premium Belohnung",
+    "referral-reward-three-description": "Verdienen Sie eine Belohnung, wenn Sie 20 Freunde werben",
+    "referral-requires": "Erfordert {count} Empfehlungen"
+  }
+  

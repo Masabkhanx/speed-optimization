@@ -1,0 +1,25 @@
+{
+  "blog-main-title": "Blog",
+  "blog-featured-title": "Yangi Platforma Arxitekturasi Bilan Tanishing",
+  "blog-featured-excerpt": "Keyingi avlod platformamizni quvvatlovchi texnik yangiliklar va ular mijozlarimiz uchun qanday foyda keltirishi haqida bilib oling.",
+  "blog-post-one-title": "Mahsulot yangilanishi: 2023-yil 2-chorak reliz eslatmalari",
+  "blog-post-one-excerpt": "Bu chorakda ishga tushirilgan barcha yangi funksiyalar va yaxshilanishlar bilan tanishing.",
+  "blog-post-two-title": "A Seriya Investitsiya Raundini E’lon Qilamiz",
+  "blog-post-two-excerpt": "So‘nggi investitsiya yangiligimiz va uning mijozlarimiz uchun nimani anglatishini mamnuniyat bilan ulashamiz.",
+  
+  "blog-category-all": "Barcha postlar",
+  "blog-category-engineering": "Muhandislik",
+  "blog-category-product": "Mahsulot",
+  "blog-category-company": "Kompaniya",
+  
+  "blog-author-john": "John Doe",
+  "blog-author-sarah": "Sarah Smith",
+  "blog-author-mike": "Mike Johnson",
+  
+  "min read": "daqiqada o‘qiladi",
+  "search-placeholder": "Maqolalarni qidiring...",
+  "newsletter-title": "Yangiliklarga obuna bo‘ling",
+  "newsletter-description": "So‘nggi postlarni elektron pochta orqali qabul qiling.",
+  "email-placeholder": "Email manzilingiz",
+  "subscribe-button": "Obuna bo‘lish"
+}

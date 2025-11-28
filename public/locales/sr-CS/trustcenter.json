@@ -1,0 +1,23 @@
+{
+  "trustcenter-main-title": "Centar za poverenje",
+  "trustcenter-one-title": "Zaštita podataka",
+  "trustcenter-one-description": "<p>Primenićemo industrijski vodeće bezbednosne mere kako bismo zaštitili vaše podatke...</p>",
+  "trustcenter-two-title": "Usaglašenost",
+  "trustcenter-two-description": "<p>Naša usklađenost sa globalnim bezbednosnim standardima osigurava odgovorno rukovanje vašim podacima...</p>",
+  "trustcenter-three-title": "Politike",
+  "trustcenter-three-description": "<p>Transparentna dokumentacija naših bezbednosnih praksi i procedura...</p>",
+  "trustcenter-four-title": "Izveštavanje o incidentima",
+  "trustcenter-four-description": "<p>Naš protokol za identifikaciju i odgovaranje na bezbednosne incidente...</p>",
+  
+  "trustcenter-status-complete": "Potpuno implementirano",
+  "trustcenter-status-in-progress": "U toku",
+  
+  "trustcenter-compliance-gdpr": "Usklađen sa GDPR-om",
+  "trustcenter-compliance-soc2": "SOC 2 Tip II",
+  "trustcenter-compliance-iso27001": "ISO 27001",
+  
+  "trustcenter-resources": "Resursi",
+  "trustcenter-doc-whitepaper": "Bezbjednosni beležnik",
+  "trustcenter-doc-policy": "Politika privatnosti",
+  "trustcenter-doc-faq": "Bezbednosna FAQ"
+}

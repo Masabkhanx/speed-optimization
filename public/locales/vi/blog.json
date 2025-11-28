@@ -1,0 +1,25 @@
+{
+  "blog-main-title": "Blog",
+  "blog-featured-title": "Giới thiệu kiến trúc nền tảng mới của chúng tôi",
+  "blog-featured-excerpt": "Tìm hiểu về những đổi mới kỹ thuật thúc đẩy nền tảng thế hệ tiếp theo và lợi ích cho khách hàng của chúng tôi.",
+  "blog-post-one-title": "Cập nhật sản phẩm: Ghi chú phát hành Q2 2023",
+  "blog-post-one-excerpt": "Khám phá các tính năng và cải tiến mới được phát hành trong quý này.",
+  "blog-post-two-title": "Thông báo vòng gọi vốn Series A",
+  "blog-post-two-excerpt": "Chúng tôi vui mừng chia sẻ thông tin về khoản đầu tư mới nhất và ý nghĩa của nó đối với khách hàng.",
+  
+  "blog-category-all": "Tất cả bài viết",
+  "blog-category-engineering": "Kỹ thuật",
+  "blog-category-product": "Sản phẩm",
+  "blog-category-company": "Công ty",
+  
+  "blog-author-john": "John Doe",
+  "blog-author-sarah": "Sarah Smith",
+  "blog-author-mike": "Mike Johnson",
+  
+  "min read": "phút đọc",
+  "search-placeholder": "Tìm kiếm bài viết...",
+  "newsletter-title": "Đăng ký nhận bản tin",
+  "newsletter-description": "Nhận các bài viết mới nhất ngay trong hộp thư của bạn.",
+  "email-placeholder": "Địa chỉ email của bạn",
+  "subscribe-button": "Đăng ký"
+}

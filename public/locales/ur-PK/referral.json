@@ -1,0 +1,33 @@
+{
+    "referral-main-title": "ریفرل پروگرام",
+    "referral-your-stats": "آپ کی ریفرل کی تفصیلات",
+    "referral-stats-description": "اپنی پیشرفت اور کمائی کو ٹریک کریں",
+    "referral-referred": "ریفر کیا گیا",
+    "referral-earned": "کمائی ہوئی",
+    "referral-pending": "زیر التواء",
+    "referral-available": "دستیاب",
+    "referral-progress-text": "{current} میں سے {needed} ریفرلز اگلے انعام کے لئے",
+    
+    "referral-your-link": "آپ کا ریفرل لنک",
+    "referral-share-facebook": "فیس بک پر شیئر کریں",
+    "referral-share-twitter": "ٹویٹر پر شیئر کریں",
+    "referral-share-linkedin": "لنکڈ ان پر شیئر کریں",
+    "referral-share-email": "ای میل کے ذریعے شیئر کریں",
+    
+    "referral-how-it-works": "یہ کیسے کام کرتا ہے",
+    "referral-step-one-title": "اپنا لنک شیئر کریں",
+    "referral-step-one-description": "اپنا منفرد ریفرل لنک دوستوں کے ساتھ شیئر کریں",
+    "referral-step-two-title": "وہ سائن اپ کریں گے",
+    "referral-step-two-description": "آپ کے دوست آپ کے لنک سے سائن اپ کریں گے",
+    "referral-step-three-title": "آپ دونوں کمائیں گے",
+    "referral-step-three-description": "جب وہ اہل عمل مکمل کریں گے تو انعامات حاصل کریں گے",
+    
+    "referral-rewards-title": "انعامات کی سطح",
+    "referral-reward-one-title": "سٹارٹر انعام",
+    "referral-reward-one-description": "جب آپ 5 دوستوں کو ریفر کرتے ہیں تو کمائیں",
+    "referral-reward-two-title": "بونس انعام",
+    "referral-reward-two-description": "جب آپ 10 دوستوں کو ریفر کرتے ہیں تو کمائیں",
+    "referral-reward-three-title": "پریمیم انعام",
+    "referral-reward-three-description": "جب آپ 20 دوستوں کو ریفر کرتے ہیں تو کمائیں",
+    "referral-requires": "{count} ریفرلز کی ضرورت ہے"
+}

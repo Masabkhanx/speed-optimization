@@ -1,0 +1,33 @@
+{
+    "referral-main-title": "Chương Trình Giới Thiệu",
+    "referral-your-stats": "Thống kê giới thiệu của bạn",
+    "referral-stats-description": "Theo dõi tiến độ và thu nhập của bạn",
+    "referral-referred": "Được giới thiệu",
+    "referral-earned": "Đã kiếm",
+    "referral-pending": "Đang chờ xử lý",
+    "referral-available": "Có sẵn",
+    "referral-progress-text": "{current} trong {needed} lượt giới thiệu để nhận phần thưởng tiếp theo",
+    
+    "referral-your-link": "Liên kết giới thiệu của bạn",
+    "referral-share-facebook": "Chia sẻ trên Facebook",
+    "referral-share-twitter": "Chia sẻ trên Twitter",
+    "referral-share-linkedin": "Chia sẻ trên LinkedIn",
+    "referral-share-email": "Chia sẻ qua Email",
+    
+    "referral-how-it-works": "Cách hoạt động",
+    "referral-step-one-title": "Chia sẻ liên kết của bạn",
+    "referral-step-one-description": "Chia sẻ liên kết giới thiệu độc đáo của bạn với bạn bè",
+    "referral-step-two-title": "Họ đăng ký",
+    "referral-step-two-description": "Bạn bè của bạn đăng ký qua liên kết của bạn",
+    "referral-step-three-title": "Cả hai cùng kiếm",
+    "referral-step-three-description": "Nhận phần thưởng khi họ hoàn thành các hành động đủ điều kiện",
+    
+    "referral-rewards-title": "Các Cấp Độ Phần Thưởng",
+    "referral-reward-one-title": "Phần Thưởng Khởi Đầu",
+    "referral-reward-one-description": "Kiếm được khi bạn giới thiệu 5 bạn",
+    "referral-reward-two-title": "Phần Thưởng Thưởng",
+    "referral-reward-two-description": "Kiếm được khi bạn giới thiệu 10 bạn",
+    "referral-reward-three-title": "Phần Thưởng Cao Cấp",
+    "referral-reward-three-description": "Kiếm được khi bạn giới thiệu 20 bạn",
+    "referral-requires": "Cần {count} lượt giới thiệu"
+}

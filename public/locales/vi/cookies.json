@@ -1,0 +1,25 @@
+{
+  "cookies-manage-title": "Quản lý Cài đặt Cookie",
+  "cookies-manage-description": "Tại đây bạn có thể chọn loại cookie bạn muốn cho phép trên trang web của chúng tôi.",
+
+  "cookies-necessary-title": "Cookie Cần Thiết",
+  "cookies-necessary-description": "Những cookie này rất quan trọng để trang web hoạt động đúng cách và không thể bị vô hiệu hóa.",
+
+  "cookies-functional-title": "Cookie Chức Năng",
+  "cookies-functional-description": "Cho phép các chức năng bổ sung và cá nhân hóa, chẳng hạn như ghi nhớ sở thích.",
+
+  "cookies-analytics-title": "Cookie Phân Tích",
+  "cookies-analytics-description": "Giúp chúng tôi hiểu cách khách truy cập sử dụng trang web để cải thiện hiệu suất.",
+
+  "cookies-marketing-title": "Cookie Tiếp Thị",
+  "cookies-marketing-description": "Được sử dụng để theo dõi khách truy cập qua các trang web và cung cấp quảng cáo phù hợp.",
+
+  "cookies-save-preferences": "Lưu Sở Thích",
+  "cookies-accept-all": "Chấp Nhận Tất Cả",
+  "cookies-learn-more": "Tìm Hiểu Thêm",
+
+  "cookies-preferences-saved": "Sở thích cookie của bạn đã được lưu thành công.",
+  "cookies-current-settings": "Cài Đặt Cookie Hiện Tại",
+  "cookies-enabled": "Đã Bật",
+  "cookies-disabled": "Đã Tắt"
+}

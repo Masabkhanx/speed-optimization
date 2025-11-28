@@ -1,0 +1,33 @@
+{
+    "referral-main-title": "Referral Dasturi",
+    "referral-your-stats": "Sizning Referral Statistikangiz",
+    "referral-stats-description": "O'zgarishlar va daromadlarni kuzatib boring",
+    "referral-referred": "Yuborilgan",
+    "referral-earned": "Olingan",
+    "referral-pending": "Kutmoqda",
+    "referral-available": "Mavjud",
+    "referral-progress-text": "{current} dan {needed} referral keyingi mukofot uchun",
+    
+    "referral-your-link": "Sizning Referral Havolangiz",
+    "referral-share-facebook": "Facebook’da ulashish",
+    "referral-share-twitter": "Twitter’da ulashish",
+    "referral-share-linkedin": "LinkedIn’da ulashish",
+    "referral-share-email": "Email orqali ulashish",
+    
+    "referral-how-it-works": "Qanday ishlaydi",
+    "referral-step-one-title": "Havolani ulashing",
+    "referral-step-one-description": "O'ziga xos referral havolangizni do'stlaringiz bilan ulashing",
+    "referral-step-two-title": "Ular ro'yxatdan o'tishadi",
+    "referral-step-two-description": "Do'stlaringiz sizning havolangiz bilan ro'yxatdan o'tishadi",
+    "referral-step-three-title": "Ikkingiz ham topasiz",
+    "referral-step-three-description": "Ular malakali harakatlarni bajarishganda mukofotlarni oling",
+    
+    "referral-rewards-title": "Mukofotlar Darajalari",
+    "referral-reward-one-title": "Boshlang'ich Mukofot",
+    "referral-reward-one-description": "5 do'stni taklif qilganingizda oling",
+    "referral-reward-two-title": "Bonus Mukofot",
+    "referral-reward-two-description": "10 do'stni taklif qilganingizda oling",
+    "referral-reward-three-title": "Premium Mukofot",
+    "referral-reward-three-description": "20 do'stni taklif qilganingizda oling",
+    "referral-requires": "{count} referral talab qilinadi"
+}

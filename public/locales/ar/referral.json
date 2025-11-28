@@ -1,0 +1,34 @@
+{
+    "referral-main-title": "برنامج الإحالة",
+    "referral-your-stats": "إحصائيات الإحالة الخاصة بك",
+    "referral-stats-description": "تتبع تقدمك وأرباحك",
+    "referral-referred": "المحال",
+    "referral-earned": "الأرباح",
+    "referral-pending": "قيد الانتظار",
+    "referral-available": "متاح",
+    "referral-progress-text": "{current} من {needed} إحالات للوصول إلى المكافأة التالية",
+    
+    "referral-your-link": "رابط الإحالة الخاص بك",
+    "referral-share-facebook": "مشاركة على فيسبوك",
+    "referral-share-twitter": "مشاركة على تويتر",
+    "referral-share-linkedin": "مشاركة على لينكدإن",
+    "referral-share-email": "مشاركة عبر البريد الإلكتروني",
+    
+    "referral-how-it-works": "كيفية عمله",
+    "referral-step-one-title": "شارك رابطك",
+    "referral-step-one-description": "شارك رابط الإحالة الفريد مع أصدقائك",
+    "referral-step-two-title": "يسجلون الاشتراك",
+    "referral-step-two-description": "يسجل أصدقاؤك الاشتراك باستخدام رابطك",
+    "referral-step-three-title": "تحصلون على المكافآت معاً",
+    "referral-step-three-description": "احصل على المكافآت عندما يكملون الإجراءات المؤهلة",
+    
+    "referral-rewards-title": "مستويات المكافآت",
+    "referral-reward-one-title": "مكافأة البداية",
+    "referral-reward-one-description": "احصل على مكافأة عندما تحيل 5 أصدقاء",
+    "referral-reward-two-title": "مكافأة إضافية",
+    "referral-reward-two-description": "احصل على مكافأة عندما تحيل 10 أصدقاء",
+    "referral-reward-three-title": "مكافأة مميزة",
+    "referral-reward-three-description": "احصل على مكافأة عندما تحيل 20 صديقاً",
+    "referral-requires": "يتطلب {count} إحالات"
+  }
+  

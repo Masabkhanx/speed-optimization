@@ -1,0 +1,25 @@
+{
+  "cookies-manage-title": "Çerez Ayarlarını Yönet",
+  "cookies-manage-description": "Burada web sitemizde hangi çerez türlerini kabul etmek istediğinizi seçebilirsiniz.",
+
+  "cookies-necessary-title": "Gerekli Çerezler",
+  "cookies-necessary-description": "Bu çerezler, web sitesinin düzgün çalışması için gereklidir ve devre dışı bırakılamaz.",
+
+  "cookies-functional-title": "Fonksiyonel Çerezler",
+  "cookies-functional-description": "Tercihlerinizi hatırlamak gibi gelişmiş işlevsellik ve kişiselleştirme sağlar.",
+
+  "cookies-analytics-title": "Analitik Çerezler",
+  "cookies-analytics-description": "Web sitesinin performansını iyileştirmek için ziyaretçilerin nasıl kullandığını anlamamıza yardımcı olur.",
+
+  "cookies-marketing-title": "Pazarlama Çerezleri",
+  "cookies-marketing-description": "Ziyaretçileri web siteleri arasında takip etmek ve ilgili reklamlar sunmak için kullanılır.",
+
+  "cookies-save-preferences": "Tercihleri Kaydet",
+  "cookies-accept-all": "Tümünü Kabul Et",
+  "cookies-learn-more": "Daha Fazla Bilgi",
+
+  "cookies-preferences-saved": "Çerez tercihlerin başarıyla kaydedildi.",
+  "cookies-current-settings": "Geçerli Çerez Ayarları",
+  "cookies-enabled": "Etkin",
+  "cookies-disabled": "Devre Dışı"
+}

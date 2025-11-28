@@ -1,0 +1,24 @@
+{
+    "trustcenter-main-title": "Centro de Confianza",
+    "trustcenter-one-title": "Protección de Datos",
+    "trustcenter-one-description": "<p>Implementamos medidas de seguridad líderes en la industria para proteger tus datos...</p>",
+    "trustcenter-two-title": "Cumplimiento",
+    "trustcenter-two-description": "<p>Nuestro cumplimiento con estándares de seguridad globales garantiza que tus datos se manejen de forma responsable...</p>",
+    "trustcenter-three-title": "Políticas",
+    "trustcenter-three-description": "<p>Documentación transparente de nuestras prácticas y procedimientos de seguridad...</p>",
+    "trustcenter-four-title": "Reporte de Incidentes",
+    "trustcenter-four-description": "<p>Nuestro protocolo para identificar y responder a incidentes de seguridad...</p>",
+  
+    "trustcenter-status-complete": "Implementado Completamente",
+    "trustcenter-status-in-progress": "En Proceso",
+  
+    "trustcenter-compliance-gdpr": "Cumple con el RGPD",
+    "trustcenter-compliance-soc2": "SOC 2 Tipo II",
+    "trustcenter-compliance-iso27001": "ISO 27001",
+  
+    "trustcenter-resources": "Recursos",
+    "trustcenter-doc-whitepaper": "Documento Técnico de Seguridad",
+    "trustcenter-doc-policy": "Política de Privacidad",
+    "trustcenter-doc-faq": "Preguntas Frecuentes de Seguridad"
+  }
+  

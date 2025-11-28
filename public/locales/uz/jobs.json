@@ -1,0 +1,39 @@
+{
+  "jobs-title": "Bizning Jamoaga Qo'shiling",
+  "jobs-description": "Hayotingizni rivojlantirish va biz bilan o'sish uchun qiziqarli karyera imkoniyatlarini o'rganing",
+  
+  "jobs-department-engineering": "Muhandislik",
+  "jobs-department-marketing": "Marketing",
+  "jobs-department-design": "Dizayn",
+  "jobs-department-hr": "Kadrlar Resurslari",
+  
+  "jobs-position-frontend": "Frontend Dasturchisi",
+  "jobs-position-frontend-description": "<p>Biz tajribali Frontend Dasturchisini jamoamizga qo'shilishga chaqiramiz. Siz foydalanuvchi interfeyslarini yaratish va mijozlarimizni xursand qiladigan funksiyalarni amalga oshirish uchun mas'ul bo'lasiz.</p>",
+  "jobs-position-frontend-requirement-1": "React bilan 3+ yil tajriba",
+  "jobs-position-frontend-requirement-2": "TypeScript haqida mustahkam bilim",
+  "jobs-position-frontend-requirement-3": "Responsive dizayn tajribasi",
+  
+  "jobs-position-backend": "Backend Dasturchisi",
+  "jobs-position-backend-description": "<p>Bizning backend jamoamizga qo'shiling va platformamizni quvvatlantiradigan kengaytiriladigan API va xizmatlarni yarating.</p>",
+  "jobs-position-backend-requirement-1": "Node.js va Express bilan tajriba",
+  "jobs-position-backend-requirement-2": "Ma'lumotlar bazasini loyihalash haqida bilim",
+  "jobs-position-backend-requirement-3": "Microservices arxitekturasi haqida tushuncha",
+  
+  "jobs-position-digital": "Raqamli Marketing Mutaxassisi",
+  "jobs-position-digital-description": "<p>Bizning onlayn mavjudligimizni oshirish va yangi mijozlarni jalb qilish uchun ijodiy Raqamli Marketing Mutaxassisini izlayapmiz.</p>",
+  "jobs-position-digital-requirement-1": "Ijtimoiy media marketingi bilan tajriba",
+  "jobs-position-digital-requirement-2": "SEO eng yaxshi amaliyotlarini bilish",
+  
+  "jobs-type-fulltime": "To'liq vaqtli",
+  "jobs-type-parttime": "Qisman vaqtli",
+  "jobs-type-contract": "Shartnoma",
+  "jobs-type-internship": "Stajirovka",
+  
+  "jobs-location-remote": "Masofaviy",
+  "jobs-location-hybrid": "Gibrid",
+  "jobs-location-onsite": "Joyida",
+  
+  "jobs-apply-now": "Hozir Ariza Bering",
+  "jobs-description-title": "Ish Tavsifi",
+  "jobs-requirements-title": "Talablar"
+}

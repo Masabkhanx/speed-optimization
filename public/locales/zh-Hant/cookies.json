@@ -1,0 +1,25 @@
+{
+  "cookies-manage-title": "管理 Cookie 设置",
+  "cookies-manage-description": "您可以在此选择允许哪些类型的 Cookie 使用。",
+
+  "cookies-necessary-title": "必要的 Cookie",
+  "cookies-necessary-description": "这些 Cookie 对网站功能至关重要，无法禁用。",
+
+  "cookies-functional-title": "功能性 Cookie",
+  "cookies-functional-description": "用于提供增强的功能和个性化体验，例如记住您的偏好。",
+
+  "cookies-analytics-title": "分析 Cookie",
+  "cookies-analytics-description": "帮助我们了解访问者如何使用网站，以改进性能。",
+
+  "cookies-marketing-title": "营销 Cookie",
+  "cookies-marketing-description": "用于跟踪访问者并显示个性化广告。",
+
+  "cookies-save-preferences": "保存偏好",
+  "cookies-accept-all": "接受所有",
+  "cookies-learn-more": "了解更多",
+
+  "cookies-preferences-saved": "您的 Cookie 偏好已成功保存。",
+  "cookies-current-settings": "当前的 Cookie 设置",
+  "cookies-enabled": "已启用",
+  "cookies-disabled": "已禁用"
+}

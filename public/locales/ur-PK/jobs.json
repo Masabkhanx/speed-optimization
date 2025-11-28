@@ -1,0 +1,39 @@
+{
+  "jobs-title": "ہمارے ٹیم میں شامل ہوں",
+  "jobs-description": "دلچسپ کیریئر کے مواقع کو تلاش کریں اور ہمارے ساتھ ترقی کریں",
+  
+  "jobs-department-engineering": "انجینئرنگ",
+  "jobs-department-marketing": "مارکیٹنگ",
+  "jobs-department-design": "ڈیزائن",
+  "jobs-department-hr": "ہیومن ریسورسز",
+  
+  "jobs-position-frontend": "فرنٹ اینڈ ڈویلپر",
+  "jobs-position-frontend-description": "<p>ہم تجربہ کار فرنٹ اینڈ ڈویلپر کی تلاش میں ہیں جو ہماری ٹیم کا حصہ بنے گا۔ آپ کو یوزر انٹرفیس بنانے اور ایسی خصوصیات کو لاگو کرنے کا ذمہ دار ہوگا جو ہمارے صارفین کو خوش کریں۔</p>",
+  "jobs-position-frontend-requirement-1": "React کے ساتھ 3+ سال کا تجربہ",
+  "jobs-position-frontend-requirement-2": "TypeScript کا مضبوط علم",
+  "jobs-position-frontend-requirement-3": "جوابی ڈیزائن کا تجربہ",
+  
+  "jobs-position-backend": "بیک اینڈ ڈویلپر",
+  "jobs-position-backend-description": "<p>ہمارے بیک اینڈ ٹیم میں شامل ہو کر اسکیل ایبل APIs اور سروسز بنائیں جو ہماری پلیٹ فارم کو طاقت دیتی ہیں۔</p>",
+  "jobs-position-backend-requirement-1": "Node.js اور Express کے ساتھ تجربہ",
+  "jobs-position-backend-requirement-2": "ڈیٹا بیس ڈیزائن کا علم",
+  "jobs-position-backend-requirement-3": "مائیکرو سروسز کے آرکیٹیکچر کی سمجھ",
+  
+  "jobs-position-digital": "ڈیجیٹل مارکیٹنگ اسپیشلسٹ",
+  "jobs-position-digital-description": "<p>ہمیں ایک تخلیقی ڈیجیٹل مارکیٹنگ اسپیشلسٹ کی ضرورت ہے جو ہماری آن لائن موجودگی کو بڑھانے اور نئے صارفین حاصل کرنے میں مدد کرے۔</p>",
+  "jobs-position-digital-requirement-1": "سوشل میڈیا مارکیٹنگ کا تجربہ",
+  "jobs-position-digital-requirement-2": "SEO کے بہترین طریقوں کا علم",
+  
+  "jobs-type-fulltime": "مکمل وقتی",
+  "jobs-type-parttime": "جز وقتی",
+  "jobs-type-contract": "معاہدہ",
+  "jobs-type-internship": "انٹرن شپ",
+  
+  "jobs-location-remote": "ریموٹ",
+  "jobs-location-hybrid": "ہائبرڈ",
+  "jobs-location-onsite": "آفس میں",
+  
+  "jobs-apply-now": "ابھی درخواست دیں",
+  "jobs-description-title": "جاب کی تفصیل",
+  "jobs-requirements-title": "ضروریات"
+}

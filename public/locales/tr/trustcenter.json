@@ -1,0 +1,23 @@
+{
+  "trustcenter-main-title": "Güven Merkezi",
+  "trustcenter-one-title": "Veri Koruma",
+  "trustcenter-one-description": "<p>Verilerinizi korumak için sektördeki en ileri güvenlik önlemlerini uyguluyoruz...</p>",
+  "trustcenter-two-title": "Uyum",
+  "trustcenter-two-description": "<p>Global güvenlik standartlarına uyumumuz, verilerinizin sorumlu bir şekilde işlenmesini sağlar...</p>",
+  "trustcenter-three-title": "Politikalar",
+  "trustcenter-three-description": "<p>Güvenlik uygulamalarımız ve prosedürlerimizin şeffaf dokümantasyonu...</p>",
+  "trustcenter-four-title": "Olay Raporlama",
+  "trustcenter-four-description": "<p>Güvenlik olaylarını tespit etme ve yanıt verme protokolümüz...</p>",
+  
+  "trustcenter-status-complete": "Tamamen Uygulandı",
+  "trustcenter-status-in-progress": "Devam Ediyor",
+  
+  "trustcenter-compliance-gdpr": "GDPR Uyumlu",
+  "trustcenter-compliance-soc2": "SOC 2 Tip II",
+  "trustcenter-compliance-iso27001": "ISO 27001",
+  
+  "trustcenter-resources": "Kaynaklar",
+  "trustcenter-doc-whitepaper": "Güvenlik Beyaz Kitap",
+  "trustcenter-doc-policy": "Gizlilik Politikası",
+  "trustcenter-doc-faq": "Güvenlik SSS"
+}

@@ -1,0 +1,34 @@
+{
+    "referral-main-title": "תוכנית הפניות",
+    "referral-your-stats": "הסטטיסטיקות שלך בהפניות",
+    "referral-stats-description": "עקוב אחרי ההתקדמות וההכנסות שלך",
+    "referral-referred": "הפניות",
+    "referral-earned": "הרוויח",
+    "referral-pending": "ממתין",
+    "referral-available": "זמין",
+    "referral-progress-text": "{current} מתוך {needed} הפניות עד לפרס הבא",
+    
+    "referral-your-link": "הקישור שלך להפניה",
+    "referral-share-facebook": "שתף בפייסבוק",
+    "referral-share-twitter": "שתף בטוויטר",
+    "referral-share-linkedin": "שתף בלינקדין",
+    "referral-share-email": "שתף במייל",
+    
+    "referral-how-it-works": "איך זה עובד",
+    "referral-step-one-title": "שתף את הקישור שלך",
+    "referral-step-one-description": "שתף את הקישור הייחודי שלך עם חברים",
+    "referral-step-two-title": "הם נרשמים",
+    "referral-step-two-description": "החברים שלך נרשמים באמצעות הקישור שלך",
+    "referral-step-three-title": "אתם שניכם מרוויחים",
+    "referral-step-three-description": "קבלו פרסים כאשר הם משלימים פעולות זכאיות",
+    
+    "referral-rewards-title": "שלבי פרסים",
+    "referral-reward-one-title": "פרס התחלה",
+    "referral-reward-one-description": "הרוויח כאשר תיפנה 5 חברים",
+    "referral-reward-two-title": "פרס בונוס",
+    "referral-reward-two-description": "הרוויח כאשר תיפנה 10 חברים",
+    "referral-reward-three-title": "פרס פרימיום",
+    "referral-reward-three-description": "הרוויח כאשר תיפנה 20 חברים",
+    "referral-requires": "דורש {count} הפניות"
+  }
+  

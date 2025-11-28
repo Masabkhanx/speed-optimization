@@ -1,0 +1,24 @@
+{
+    "trustcenter-main-title": "Trust Center",
+    "trustcenter-one-title": "Datenschutz",
+    "trustcenter-one-description": "<p>Wir setzen branchenführende Sicherheitsmaßnahmen ein, um Ihre Daten zu schützen...</p>",
+    "trustcenter-two-title": "Compliance",
+    "trustcenter-two-description": "<p>Unsere Einhaltung globaler Sicherheitsstandards stellt sicher, dass Ihre Daten verantwortungsvoll behandelt werden...</p>",
+    "trustcenter-three-title": "Richtlinien",
+    "trustcenter-three-description": "<p>Transparente Dokumentation unserer Sicherheitspraktiken und -verfahren...</p>",
+    "trustcenter-four-title": "Vorfallmeldung",
+    "trustcenter-four-description": "<p>Unser Protokoll zur Erkennung und Reaktion auf Sicherheitsvorfälle...</p>",
+  
+    "trustcenter-status-complete": "Vollständig implementiert",
+    "trustcenter-status-in-progress": "In Arbeit",
+  
+    "trustcenter-compliance-gdpr": "DSGVO-konform",
+    "trustcenter-compliance-soc2": "SOC 2 Typ II",
+    "trustcenter-compliance-iso27001": "ISO 27001",
+  
+    "trustcenter-resources": "Ressourcen",
+    "trustcenter-doc-whitepaper": "Sicherheits-Whitepaper",
+    "trustcenter-doc-policy": "Datenschutzrichtlinie",
+    "trustcenter-doc-faq": "Häufige Sicherheitsfragen"
+  }
+  

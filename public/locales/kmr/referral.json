@@ -1,0 +1,33 @@
+{
+    "referral-main-title": "Referral Program",
+    "referral-your-stats": "Your Referral Stats",
+    "referral-stats-description": "Track your progress and earnings",
+    "referral-referred": "Referred",
+    "referral-earned": "Earned",
+    "referral-pending": "Pending",
+    "referral-available": "Available",
+    "referral-progress-text": "{current} of {needed} referrals to next reward",
+    
+    "referral-your-link": "Your Referral Link",
+    "referral-share-facebook": "Share on Facebook",
+    "referral-share-twitter": "Share on Twitter",
+    "referral-share-linkedin": "Share on LinkedIn",
+    "referral-share-email": "Share via Email",
+    
+    "referral-how-it-works": "How It Works",
+    "referral-step-one-title": "Share Your Link",
+    "referral-step-one-description": "Share your unique referral link with friends",
+    "referral-step-two-title": "They Sign Up",
+    "referral-step-two-description": "Your friends sign up using your link",
+    "referral-step-three-title": "You Both Earn",
+    "referral-step-three-description": "Get rewards when they complete qualifying actions",
+    
+    "referral-rewards-title": "Reward Tiers",
+    "referral-reward-one-title": "Starter Reward",
+    "referral-reward-one-description": "Earn when you refer 5 friends",
+    "referral-reward-two-title": "Bonus Reward",
+    "referral-reward-two-description": "Earn when you refer 10 friends",
+    "referral-reward-three-title": "Premium Reward",
+    "referral-reward-three-description": "Earn when you refer 20 friends",
+    "referral-requires": "Requires {count} referrals"
+  }

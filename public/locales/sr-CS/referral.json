@@ -1,0 +1,33 @@
+{
+    "referral-main-title": "Referral Program",
+  "referral-your-stats": "Statistike vaših preporuka",
+  "referral-stats-description": "Pratite svoj napredak i zaradu",
+  "referral-referred": "Preporučeno",
+  "referral-earned": "Zarađeno",
+  "referral-pending": "Na čekanju",
+  "referral-available": "Dostupno",
+  "referral-progress-text": "{current} od {needed} preporuka do sledeće nagrade",
+  
+  "referral-your-link": "Vaš referral link",
+  "referral-share-facebook": "Podelite na Facebook-u",
+  "referral-share-twitter": "Podelite na Twitter-u",
+  "referral-share-linkedin": "Podelite na LinkedIn-u",
+  "referral-share-email": "Podelite putem email-a",
+  
+  "referral-how-it-works": "Kako funkcioniše",
+  "referral-step-one-title": "Podelite svoj link",
+  "referral-step-one-description": "Podelite svoj jedinstveni referral link sa prijateljima",
+  "referral-step-two-title": "Oni se registruju",
+  "referral-step-two-description": "Vaši prijatelji se registruju koristeći vaš link",
+  "referral-step-three-title": "Oboje zarađujete",
+  "referral-step-three-description": "Osvojite nagrade kada oni završe kvalifikovane akcije",
+  
+  "referral-rewards-title": "Nagrade po nivoima",
+  "referral-reward-one-title": "Startna nagrada",
+  "referral-reward-one-description": "Zaradite kada preporučite 5 prijatelja",
+  "referral-reward-two-title": "Bonus nagrada",
+  "referral-reward-two-description": "Zaradite kada preporučite 10 prijatelja",
+  "referral-reward-three-title": "Premium nagrada",
+  "referral-reward-three-description": "Zaradite kada preporučite 20 prijatelja",
+  "referral-requires": "Potrebno je {count} preporuka"
+  }

@@ -1,0 +1,40 @@
+{
+    "jobs-title": "انضم إلى فريقنا",
+    "jobs-description": "استكشف فرص العمل المثيرة وحقق النمو معنا",
+    
+    "jobs-department-engineering": "الهندسة",
+    "jobs-department-marketing": "التسويق",
+    "jobs-department-design": "التصميم",
+    "jobs-department-hr": "الموارد البشرية",
+    
+    "jobs-position-frontend": "مطور الواجهة الأمامية",
+    "jobs-position-frontend-description": "<p>نبحث عن مطور واجهة أمامية ذو خبرة للانضمام إلى فريقنا. ستكون مسؤولاً عن بناء واجهات المستخدم وتنفيذ الميزات التي تُرضي عملاءنا.</p>",
+    "jobs-position-frontend-requirement-1": "خبرة لا تقل عن 3 سنوات في React",
+    "jobs-position-frontend-requirement-2": "معرفة قوية بـ TypeScript",
+    "jobs-position-frontend-requirement-3": "خبرة في التصميم المتجاوب",
+    
+    "jobs-position-backend": "مطور الواجهة الخلفية",
+    "jobs-position-backend-description": "<p>انضم إلى فريقنا الخلفي لبناء واجهات برمجية وخدمات قابلة للتوسع تدعم منصتنا.</p>",
+    "jobs-position-backend-requirement-1": "خبرة في Node.js و Express",
+    "jobs-position-backend-requirement-2": "معرفة بتصميم قواعد البيانات",
+    "jobs-position-backend-requirement-3": "فهم لهندسة الخدمات المصغرة (Microservices)",
+    
+    "jobs-position-digital": "أخصائي التسويق الرقمي",
+    "jobs-position-digital-description": "<p>نحتاج إلى أخصائي تسويق رقمي مبدع للمساعدة في تنمية حضورنا عبر الإنترنت وجذب عملاء جدد.</p>",
+    "jobs-position-digital-requirement-1": "خبرة في التسويق عبر وسائل التواصل الاجتماعي",
+    "jobs-position-digital-requirement-2": "معرفة بأفضل ممارسات تحسين محركات البحث (SEO)",
+    
+    "jobs-type-fulltime": "دوام كامل",
+    "jobs-type-parttime": "دوام جزئي",
+    "jobs-type-contract": "عقد",
+    "jobs-type-internship": "تدريب",
+    
+    "jobs-location-remote": "عن بُعد",
+    "jobs-location-hybrid": "مختلط",
+    "jobs-location-onsite": "في الموقع",
+    
+    "jobs-apply-now": "قدِّم الآن",
+    "jobs-description-title": "وصف الوظيفة",
+    "jobs-requirements-title": "المتطلبات"
+  }
+  

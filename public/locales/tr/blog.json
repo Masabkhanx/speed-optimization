@@ -1,0 +1,25 @@
+{
+  "blog-main-title": "Blog",
+  "blog-featured-title": "Yeni Platform Mimarisini Tanıtıyoruz",
+  "blog-featured-excerpt": "Bir sonraki nesil platformumuzu güçlendiren teknik yenilikleri ve bunun müşterilerimize nasıl fayda sağladığını öğrenin.",
+  "blog-post-one-title": "Ürün Güncellemesi: Q2 2023 Sürüm Notları",
+  "blog-post-one-excerpt": "Bu çeyrekte başlattığımız tüm yeni özellikleri ve geliştirmeleri keşfedin.",
+  "blog-post-two-title": "Seri A Yatırım Turu Duyurusu",
+  "blog-post-two-excerpt": "Son finansmanımızı ve bunun müşterilerimize ne anlama geldiğini paylaşmaktan heyecan duyuyoruz.",
+  
+  "blog-category-all": "Tüm Gönderiler",
+  "blog-category-engineering": "Mühendislik",
+  "blog-category-product": "Ürün",
+  "blog-category-company": "Şirket",
+  
+  "blog-author-john": "John Doe",
+  "blog-author-sarah": "Sarah Smith",
+  "blog-author-mike": "Mike Johnson",
+  
+  "min read": "dk okuma",
+  "search-placeholder": "Makale ara...",
+  "newsletter-title": "Bültenimize Abone Olun",
+  "newsletter-description": "En son gönderileri doğrudan gelen kutunuza alın.",
+  "email-placeholder": "E-posta adresiniz",
+  "subscribe-button": "Abone Ol"
+}

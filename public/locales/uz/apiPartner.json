@@ -1,0 +1,21 @@
+{
+  "apiPartner-hero-title": "Bizning API Platformamiz bilan biznesingizni kuchaytiring",
+  "apiPartner-hero-subtitle": "Bizning ishonchli API yechimlarimiz bilan xizmatlaringizni osongina integratsiya qiling, kengaytiring va boshqaring.",
+  "apiPartner-hero-primaryButton": "Boshlash",
+  "apiPartner-hero-secondaryButton": "Ko'proq ma'lumot",
+
+  "apiPartner-section1-title": "Nima uchun bizning API Platformamizni tanlash kerak?",
+  "apiPartner-section1-content": "Bizning API Hamkor Platformamiz bizneslaringizni integratsiyani soddalashtirish, samaradorlikni oshirish va xavfsiz hamda kengaytiriladigan yechimlar bilan yangi daromad manbalarini ochish uchun yaratilgan.",
+
+  "apiPartner-section2-title": "Asosiy Xususiyatlar",
+  "apiPartner-feature1-title": "Oson Integratsiya",
+  "apiPartner-feature1-description": "To‘liq API hujjatlari va qo‘llab-quvvatlash yordamida tizimlaringiz va xizmatlaringizni osongina ulang.",
+  "apiPartner-feature2-title": "Kengayuvchanlik",
+  "apiPartner-feature2-description": "Bizning infratuzilmamiz o'sayotgan talablarni qo'llab-quvvatlaydi va barcha o'lchamdagi bizneslar uchun mos keladi.",
+  "apiPartner-feature3-title": "Ilg‘or Xavfsizlik",
+  "apiPartner-feature3-description": "Biz sizning ma'lumotlaringizni himoya qilish va xavfsiz API tranzaksiyalarini ta'minlash uchun kuchli xavfsizlik protokollarini taqdim etamiz.",
+
+  "apiPartner-section3-title": "Boshlashga tayyormisiz?",
+  "apiPartner-section3-content": "Muvaffaqiyatli API hamkorlarimiz tarmog‘iga qo‘shiling va kuchli integratsiya vositalari bilan biznesingizni rivojlantiring.",
+  "apiPartner-section3-buttonText": "Hamkor bo‘ling"
+}

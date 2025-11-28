@@ -1,0 +1,25 @@
+{
+  "cookies-manage-title": "Hantera cookieinställningar",
+  "cookies-manage-description": "Här kan du välja vilka typer av cookies du vill tillåta på vår webbplats.",
+
+  "cookies-necessary-title": "Nödvändiga cookies",
+  "cookies-necessary-description": "Dessa cookies är nödvändiga för att webbplatsen ska fungera korrekt och kan inte inaktiveras.",
+
+  "cookies-functional-title": "Funktionella cookies",
+  "cookies-functional-description": "Aktiverar förbättrad funktionalitet och anpassning, till exempel att komma ihåg inställningar.",
+
+  "cookies-analytics-title": "Analyscookies",
+  "cookies-analytics-description": "Hjälper oss att förstå hur besökare använder webbplatsen för att förbättra prestandan.",
+
+  "cookies-marketing-title": "Marknadsföringscookies",
+  "cookies-marketing-description": "Används för att spåra besökare över olika webbplatser och leverera relevanta annonser.",
+
+  "cookies-save-preferences": "Spara inställningar",
+  "cookies-accept-all": "Acceptera alla",
+  "cookies-learn-more": "Läs mer",
+
+  "cookies-preferences-saved": "Dina cookieinställningar har sparats.",
+  "cookies-current-settings": "Nuvarande cookieinställningar",
+  "cookies-enabled": "Aktiverad",
+  "cookies-disabled": "Inaktiverad"
+}

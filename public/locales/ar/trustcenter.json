@@ -1,0 +1,24 @@
+{
+    "trustcenter-main-title": "مركز الثقة",
+    "trustcenter-one-title": "حماية البيانات",
+    "trustcenter-one-description": "<p>نُطبق تدابير أمان رائدة في المجال لحماية بياناتك...</p>",
+    "trustcenter-two-title": "الامتثال",
+    "trustcenter-two-description": "<p>يضمن التزامنا بالمعايير الأمنية العالمية التعامل مع بياناتك بمسؤولية...</p>",
+    "trustcenter-three-title": "السياسات",
+    "trustcenter-three-description": "<p>توثيق شفاف لممارسات وإجراءات الأمان لدينا...</p>",
+    "trustcenter-four-title": "الإبلاغ عن الحوادث",
+    "trustcenter-four-description": "<p>بروتوكولنا لتحديد الحوادث الأمنية والاستجابة لها...</p>",
+  
+    "trustcenter-status-complete": "تم التنفيذ بالكامل",
+    "trustcenter-status-in-progress": "قيد التنفيذ",
+  
+    "trustcenter-compliance-gdpr": "متوافق مع اللائحة العامة لحماية البيانات (GDPR)",
+    "trustcenter-compliance-soc2": "SOC 2 النوع الثاني",
+    "trustcenter-compliance-iso27001": "ISO 27001",
+  
+    "trustcenter-resources": "الموارد",
+    "trustcenter-doc-whitepaper": "الورقة البيضاء الأمنية",
+    "trustcenter-doc-policy": "سياسة الخصوصية",
+    "trustcenter-doc-faq": "الأسئلة الشائعة حول الأمان"
+  }
+  

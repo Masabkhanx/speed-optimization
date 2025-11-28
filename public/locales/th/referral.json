@@ -1,0 +1,33 @@
+{
+  "referral-main-title": "โปรแกรมแนะนำ",
+  "referral-your-stats": "สถิติการแนะนำของคุณ",
+  "referral-stats-description": "ติดตามความคืบหน้าและรายได้ของคุณ",
+  "referral-referred": "ผู้ที่แนะนำ",
+  "referral-earned": "รายได้ที่ได้รับ",
+  "referral-pending": "รอดำเนินการ",
+  "referral-available": "สามารถใช้งานได้",
+  "referral-progress-text": "{current} จาก {needed} การแนะนำเพื่อรับรางวัลถัดไป",
+  
+  "referral-your-link": "ลิงก์การแนะนำของคุณ",
+  "referral-share-facebook": "แชร์บน Facebook",
+  "referral-share-twitter": "แชร์บน Twitter",
+  "referral-share-linkedin": "แชร์บน LinkedIn",
+  "referral-share-email": "แชร์ผ่านอีเมล",
+  
+  "referral-how-it-works": "วิธีการทำงาน",
+  "referral-step-one-title": "แชร์ลิงก์ของคุณ",
+  "referral-step-one-description": "แชร์ลิงก์การแนะนำเฉพาะของคุณกับเพื่อน",
+  "referral-step-two-title": "พวกเขาลงทะเบียน",
+  "referral-step-two-description": "เพื่อนของคุณลงทะเบียนโดยใช้ลิงก์ของคุณ",
+  "referral-step-three-title": "ทั้งคุณและพวกเขาได้รับรางวัล",
+  "referral-step-three-description": "รับรางวัลเมื่อพวกเขาทำการกระทำที่มีคุณสมบัติตามกำหนด",
+  
+  "referral-rewards-title": "ระดับรางวัล",
+  "referral-reward-one-title": "รางวัลเริ่มต้น",
+  "referral-reward-one-description": "รับเมื่อคุณแนะนำเพื่อน 5 คน",
+  "referral-reward-two-title": "รางวัลโบนัส",
+  "referral-reward-two-description": "รับเมื่อคุณแนะนำเพื่อน 10 คน",
+  "referral-reward-three-title": "รางวัลพรีเมียม",
+  "referral-reward-three-description": "รับเมื่อคุณแนะนำเพื่อน 20 คน",
+  "referral-requires": "ต้องการ {count} การแนะนำ"
+}

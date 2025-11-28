@@ -1,0 +1,39 @@
+{
+    "jobs-title": "Join Our Team",
+    "jobs-description": "Explore exciting career opportunities and grow with us",
+    
+    "jobs-department-engineering": "Engineering",
+    "jobs-department-marketing": "Marketing",
+    "jobs-department-design": "Design",
+    "jobs-department-hr": "Human Resources",
+    
+    "jobs-position-frontend": "Frontend Developer",
+    "jobs-position-frontend-description": "<p>We're looking for an experienced Frontend Developer to join our team. You'll be responsible for building user interfaces and implementing features that delight our customers.</p>",
+    "jobs-position-frontend-requirement-1": "3+ years of experience with React",
+    "jobs-position-frontend-requirement-2": "Strong knowledge of TypeScript",
+    "jobs-position-frontend-requirement-3": "Experience with responsive design",
+    
+    "jobs-position-backend": "Backend Developer",
+    "jobs-position-backend-description": "<p>Join our backend team to build scalable APIs and services that power our platform.</p>",
+    "jobs-position-backend-requirement-1": "Experience with Node.js and Express",
+    "jobs-position-backend-requirement-2": "Knowledge of database design",
+    "jobs-position-backend-requirement-3": "Understanding of microservices architecture",
+    
+    "jobs-position-digital": "Digital Marketing Specialist",
+    "jobs-position-digital-description": "<p>We need a creative Digital Marketing Specialist to help grow our online presence and acquire new customers.</p>",
+    "jobs-position-digital-requirement-1": "Experience with social media marketing",
+    "jobs-position-digital-requirement-2": "Knowledge of SEO best practices",
+    
+    "jobs-type-fulltime": "Full-time",
+    "jobs-type-parttime": "Part-time",
+    "jobs-type-contract": "Contract",
+    "jobs-type-internship": "Internship",
+    
+    "jobs-location-remote": "Remote",
+    "jobs-location-hybrid": "Hybrid",
+    "jobs-location-onsite": "On-site",
+    
+    "jobs-apply-now": "Jelentkezzen most",
+    "jobs-description-title": "Munkakör leírása",
+    "jobs-requirements-title": "Követelmények"
+  }

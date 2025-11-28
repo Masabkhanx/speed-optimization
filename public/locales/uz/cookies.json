@@ -1,0 +1,25 @@
+{
+  "cookies-manage-title": "Cookie Sozlamalarini Boshqarish",
+  "cookies-manage-description": "Bu yerda siz bizning veb-saytimizda qaysi turdagi cookie'larni yoqishni xohlayotganingizni tanlashingiz mumkin.",
+
+  "cookies-necessary-title": "Zarur Cookies",
+  "cookies-necessary-description": "Bu cookie'lar veb-saytning to'g'ri ishlashi uchun zarur bo'lib, ularni o'chirish mumkin emas.",
+
+  "cookies-functional-title": "Funktsional Cookies",
+  "cookies-functional-description": "Qo'shimcha funksionallik va shaxsiylashtirishni yoqish, masalan, afzalliklarni eslab qolish.",
+
+  "cookies-analytics-title": "Tahlil Cookies",
+  "cookies-analytics-description": "Bizga veb-saytni qanday ishlatilishini tushunishga yordam beradi, shuningdek, samaradorlikni oshiradi.",
+
+  "cookies-marketing-title": "Marketing Cookies",
+  "cookies-marketing-description": "Veb-saytlar bo'ylab tashrif buyuruvchilarni kuzatish va tegishli reklamalarni yetkazish uchun ishlatiladi.",
+
+  "cookies-save-preferences": "Afzalliklarni Saqlash",
+  "cookies-accept-all": "Hammasini Qabul Qilish",
+  "cookies-learn-more": "Ko'proq Ma'lumot Olish",
+
+  "cookies-preferences-saved": "Cookie afzalliklaringiz muvaffaqiyatli saqlandi.",
+  "cookies-current-settings": "Hozirgi Cookie Sozlamalari",
+  "cookies-enabled": "Yoqilgan",
+  "cookies-disabled": "O'chirilgan"
+}

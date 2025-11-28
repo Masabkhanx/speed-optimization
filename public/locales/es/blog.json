@@ -1,0 +1,26 @@
+{
+    "blog-main-title": "Blog",
+    "blog-featured-title": "Presentamos la nueva arquitectura de nuestra plataforma",
+    "blog-featured-excerpt": "Conoce las innovaciones técnicas que impulsan nuestra plataforma de próxima generación y cómo benefician a nuestros clientes.",
+    "blog-post-one-title": "Actualización de producto: Notas de la versión Q2 2023",
+    "blog-post-one-excerpt": "Descubre todas las nuevas funciones y mejoras que hemos lanzado este trimestre.",
+    "blog-post-two-title": "Anunciamos nuestra ronda de financiación Serie A",
+    "blog-post-two-excerpt": "Estamos emocionados de compartir las noticias sobre nuestra última financiación y lo que significa para nuestros clientes.",
+    
+    "blog-category-all": "Todas las publicaciones",
+    "blog-category-engineering": "Ingeniería",
+    "blog-category-product": "Producto",
+    "blog-category-company": "Empresa",
+    
+    "blog-author-john": "John Doe",
+    "blog-author-sarah": "Sarah Smith",
+    "blog-author-mike": "Mike Johnson",
+    
+    "min read": "min de lectura",
+    "search-placeholder": "Buscar artículos...",
+    "newsletter-title": "Suscríbete a nuestro boletín",
+    "newsletter-description": "Recibe las últimas publicaciones directamente en tu bandeja de entrada.",
+    "email-placeholder": "Tu dirección de correo",
+    "subscribe-button": "Suscribirse"
+  }
+  

@@ -1,0 +1,40 @@
+{
+    "jobs-title": "加入我们的团队",
+    "jobs-description": "探索激动人心的职业机会，与我们一起成长",
+  
+    "jobs-department-engineering": "工程",
+    "jobs-department-marketing": "市场营销",
+    "jobs-department-design": "设计",
+    "jobs-department-hr": "人力资源",
+  
+    "jobs-position-frontend": "前端开发工程师",
+    "jobs-position-frontend-description": "<p>我们正在寻找一位有经验的前端开发工程师加入我们的团队。您将负责构建用户界面并实现能让客户满意的功能。</p>",
+    "jobs-position-frontend-requirement-1": "3年以上React经验",
+    "jobs-position-frontend-requirement-2": "精通TypeScript",
+    "jobs-position-frontend-requirement-3": "有响应式设计经验",
+  
+    "jobs-position-backend": "后端开发工程师",
+    "jobs-position-backend-description": "<p>加入我们的后端团队，构建可扩展的API和服务，驱动我们的平台。</p>",
+    "jobs-position-backend-requirement-1": "有Node.js和Express经验",
+    "jobs-position-backend-requirement-2": "熟悉数据库设计",
+    "jobs-position-backend-requirement-3": "了解微服务架构",
+  
+    "jobs-position-digital": "数字营销专员",
+    "jobs-position-digital-description": "<p>我们需要一位创意十足的数字营销专员，帮助我们扩大在线影响力并吸引新客户。</p>",
+    "jobs-position-digital-requirement-1": "有社交媒体营销经验",
+    "jobs-position-digital-requirement-2": "了解SEO最佳实践",
+  
+    "jobs-type-fulltime": "全职",
+    "jobs-type-parttime": "兼职",
+    "jobs-type-contract": "合同",
+    "jobs-type-internship": "实习",
+  
+    "jobs-location-remote": "远程",
+    "jobs-location-hybrid": "混合办公",
+    "jobs-location-onsite": "现场办公",
+  
+    "jobs-apply-now": "立即申请",
+    "jobs-description-title": "职位描述",
+    "jobs-requirements-title": "要求"
+  }
+  

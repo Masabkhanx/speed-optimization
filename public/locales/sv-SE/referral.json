@@ -1,0 +1,33 @@
+{
+  "referral-main-title": "Värvningsprogram",
+  "referral-your-stats": "Dina värvningsstatistik",
+  "referral-stats-description": "Följ dina framsteg och intäkter",
+  "referral-referred": "Värvade",
+  "referral-earned": "Tjänat",
+  "referral-pending": "Väntande",
+  "referral-available": "Tillgängligt",
+  "referral-progress-text": "{current} av {needed} värvningar till nästa belöning",
+
+  "referral-your-link": "Din värvningslänk",
+  "referral-share-facebook": "Dela på Facebook",
+  "referral-share-twitter": "Dela på Twitter",
+  "referral-share-linkedin": "Dela på LinkedIn",
+  "referral-share-email": "Dela via e-post",
+
+  "referral-how-it-works": "Så här fungerar det",
+  "referral-step-one-title": "Dela din länk",
+  "referral-step-one-description": "Dela din unika värvningslänk med vänner",
+  "referral-step-two-title": "De registrerar sig",
+  "referral-step-two-description": "Dina vänner registrerar sig via din länk",
+  "referral-step-three-title": "Ni tjänar båda",
+  "referral-step-three-description": "Få belöningar när de genomför kvalificerande åtgärder",
+
+  "referral-rewards-title": "Belöningsnivåer",
+  "referral-reward-one-title": "Startbelöning",
+  "referral-reward-one-description": "Tjäna när du värvar 5 vänner",
+  "referral-reward-two-title": "Bonusbelöning",
+  "referral-reward-two-description": "Tjäna när du värvar 10 vänner",
+  "referral-reward-three-title": "Premiumbelöning",
+  "referral-reward-three-description": "Tjäna när du värvar 20 vänner",
+  "referral-requires": "Kräver {count} värvningar"
+}

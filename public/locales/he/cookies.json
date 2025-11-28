@@ -1,0 +1,25 @@
+{
+  "cookies-manage-title": "ניהול הגדרות עוגיות",
+  "cookies-manage-description": "כאן תוכל לבחור אילו סוגי עוגיות לאפשר באתר שלנו.",
+
+  "cookies-necessary-title": "עוגיות חיוניות",
+  "cookies-necessary-description": "עוגיות אלה חיוניות להפעלת האתר ואינן ניתנות לביטול.",
+
+  "cookies-functional-title": "עוגיות פונקציונליות",
+  "cookies-functional-description": "מאפשרות פונקציות מתקדמות והתאמה אישית, כגון זכירת העדפותיך.",
+
+  "cookies-analytics-title": "עוגיות ניתוח",
+  "cookies-analytics-description": "עוזרות לנו להבין כיצד מבקרים משתמשים באתר ולשפר את הביצועים.",
+
+  "cookies-marketing-title": "עוגיות שיווק",
+  "cookies-marketing-description": "משמשות למעקב אחר מבקרים ולהצגת פרסומות מותאמות אישית.",
+
+  "cookies-save-preferences": "שמור העדפות",
+  "cookies-accept-all": "אשר הכול",
+  "cookies-learn-more": "למידע נוסף",
+
+  "cookies-preferences-saved": "העדפות העוגיות שלך נשמרו בהצלחה.",
+  "cookies-current-settings": "הגדרות העוגיות הנוכחיות",
+  "cookies-enabled": "מאופשרות",
+  "cookies-disabled": "מושבתות"
+}

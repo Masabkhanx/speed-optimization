@@ -1,0 +1,39 @@
+{
+  "jobs-title": "Ekibimize Katılın",
+  "jobs-description": "Heyecan verici kariyer fırsatlarını keşfedin ve bizimle büyüyün",
+  
+  "jobs-department-engineering": "Mühendislik",
+  "jobs-department-marketing": "Pazarlama",
+  "jobs-department-design": "Tasarım",
+  "jobs-department-hr": "İnsan Kaynakları",
+  
+  "jobs-position-frontend": "Frontend Geliştirici",
+  "jobs-position-frontend-description": "<p>Ekibimize katılacak deneyimli bir Frontend Geliştirici arıyoruz. Kullanıcı arayüzleri oluşturacak ve müşterilerimizi memnun edecek özellikler uygulayacaksınız.</p>",
+  "jobs-position-frontend-requirement-1": "React ile 3+ yıl deneyim",
+  "jobs-position-frontend-requirement-2": "TypeScript konusunda güçlü bilgi",
+  "jobs-position-frontend-requirement-3": "Duyarlı tasarım deneyimi",
+  
+  "jobs-position-backend": "Backend Geliştirici",
+  "jobs-position-backend-description": "<p>Platformumuzu destekleyen ölçeklenebilir API'ler ve hizmetler geliştirmek için backend ekibimize katılın.</p>",
+  "jobs-position-backend-requirement-1": "Node.js ve Express deneyimi",
+  "jobs-position-backend-requirement-2": "Veritabanı tasarımı bilgisi",
+  "jobs-position-backend-requirement-3": "Mikro hizmetler mimarisi anlayışı",
+  
+  "jobs-position-digital": "Dijital Pazarlama Uzmanı",
+  "jobs-position-digital-description": "<p>Çevrimiçi varlığımızı büyütmek ve yeni müşteriler kazanmak için yaratıcı bir Dijital Pazarlama Uzmanı arıyoruz.</p>",
+  "jobs-position-digital-requirement-1": "Sosyal medya pazarlama deneyimi",
+  "jobs-position-digital-requirement-2": "SEO en iyi uygulamaları bilgisi",
+  
+  "jobs-type-fulltime": "Tam Zamanlı",
+  "jobs-type-parttime": "Yarı Zamanlı",
+  "jobs-type-contract": "Sözleşmeli",
+  "jobs-type-internship": "Stajyerlik",
+  
+  "jobs-location-remote": "Uzaktan",
+  "jobs-location-hybrid": "Hibrit",
+  "jobs-location-onsite": "Ofiste",
+  
+  "jobs-apply-now": "Şimdi Başvur",
+  "jobs-description-title": "İş Tanımı",
+  "jobs-requirements-title": "Gereksinimler"
+}

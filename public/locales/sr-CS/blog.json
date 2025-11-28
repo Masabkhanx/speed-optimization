@@ -1,0 +1,25 @@
+{
+  "blog-main-title": "Blog",
+  "blog-featured-title": "Predstavljamo našu novu arhitekturu platforme",
+  "blog-featured-excerpt": "Saznajte više o tehničkim inovacijama koje pokreću našu platformu nove generacije i kako one koriste našim korisnicima.",
+  "blog-post-one-title": "Ažuriranje proizvoda: Beleške o izdanju za drugo tromesečje 2023.",
+  "blog-post-one-excerpt": "Otkrijte sve nove funkcije i poboljšanja koja smo lansirali ovog kvartala.",
+  "blog-post-two-title": "Najava runde finansiranja Serije A",
+  "blog-post-two-excerpt": "Sa uzbuđenjem delimo vesti o našem najnovijem finansiranju i šta to znači za naše korisnike.",
+  
+  "blog-category-all": "Svi postovi",
+  "blog-category-engineering": "Inženjering",
+  "blog-category-product": "Proizvod",
+  "blog-category-company": "Kompanija",
+  
+  "blog-author-john": "Džon Do",
+  "blog-author-sarah": "Sara Smit",
+  "blog-author-mike": "Majk Džonson",
+  
+  "min read": "min čitanja",
+  "search-placeholder": "Pretraži članke...",
+  "newsletter-title": "Pretplatite se na naš newsletter",
+  "newsletter-description": "Najnoviji postovi direktno u vašem inbox-u.",
+  "email-placeholder": "Vaša email adresa",
+  "subscribe-button": "Pretplati se"
+}

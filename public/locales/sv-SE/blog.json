@@ -1,0 +1,25 @@
+{
+  "blog-main-title": "Blogg",
+  "blog-featured-title": "Introducerar vår nya plattformsarkitektur",
+  "blog-featured-excerpt": "Läs om de tekniska innovationerna som driver vår nästa generations plattform och hur den gynnar våra kunder.",
+  "blog-post-one-title": "Produktuppdatering: Q2 2023 releaseanteckningar",
+  "blog-post-one-excerpt": "Upptäck alla nya funktioner och förbättringar vi har lanserat denna kvartal.",
+  "blog-post-two-title": "Tillkännagivande av vår serie A finansieringsrunda",
+  "blog-post-two-excerpt": "Vi är glada att dela nyheten om vår senaste finansiering och vad det innebär för våra kunder.",
+  
+  "blog-category-all": "Alla inlägg",
+  "blog-category-engineering": "Ingenjörsvetenskap",
+  "blog-category-product": "Produkt",
+  "blog-category-company": "Företag",
+  
+  "blog-author-john": "John Doe",
+  "blog-author-sarah": "Sarah Smith",
+  "blog-author-mike": "Mike Johnson",
+  
+  "min read": "min läsning",
+  "search-placeholder": "Sök artiklar...",
+  "newsletter-title": "Prenumerera på vårt nyhetsbrev",
+  "newsletter-description": "Få de senaste inläggen levererade direkt till din inkorg.",
+  "email-placeholder": "Din e-postadress",
+  "subscribe-button": "Prenumerera"
+}

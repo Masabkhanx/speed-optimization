@@ -1,0 +1,23 @@
+{
+    "trustcenter-main-title": "Trung Tâm Tin Cậy",
+    "trustcenter-one-title": "Bảo Vệ Dữ Liệu",
+    "trustcenter-one-description": "<p>Chúng tôi triển khai các biện pháp bảo mật hàng đầu trong ngành để bảo vệ dữ liệu của bạn...</p>",
+    "trustcenter-two-title": "Tuân Thủ",
+    "trustcenter-two-description": "<p>Việc tuân thủ các tiêu chuẩn bảo mật toàn cầu của chúng tôi đảm bảo rằng dữ liệu của bạn được xử lý một cách có trách nhiệm...</p>",
+    "trustcenter-three-title": "Chính Sách",
+    "trustcenter-three-description": "<p>Hồ sơ minh bạch về các phương pháp và quy trình bảo mật của chúng tôi...</p>",
+    "trustcenter-four-title": "Báo Cáo Sự Cố",
+    "trustcenter-four-description": "<p>Chúng tôi có quy trình để xác định và phản ứng với các sự cố bảo mật...</p>",
+    
+    "trustcenter-status-complete": "Đã Triển Khai Hoàn Toàn",
+    "trustcenter-status-in-progress": "Đang Tiến Hành",
+    
+    "trustcenter-compliance-gdpr": "Tuân Thủ GDPR",
+    "trustcenter-compliance-soc2": "SOC 2 Loại II",
+    "trustcenter-compliance-iso27001": "ISO 27001",
+    
+    "trustcenter-resources": "Tài Nguyên",
+    "trustcenter-doc-whitepaper": "Tài Liệu Bảo Mật",
+    "trustcenter-doc-policy": "Chính Sách Bảo Mật",
+    "trustcenter-doc-faq": "Câu Hỏi Thường Gặp Bảo Mật"
+}

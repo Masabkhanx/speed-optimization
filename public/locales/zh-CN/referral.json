@@ -1,0 +1,34 @@
+{
+    "referral-main-title": "推荐计划",
+    "referral-your-stats": "您的推荐统计",
+    "referral-stats-description": "跟踪您的进展和收入",
+    "referral-referred": "已推荐",
+    "referral-earned": "已赚取",
+    "referral-pending": "待处理",
+    "referral-available": "可用",
+    "referral-progress-text": "距离下一个奖励还差 {current} / {needed} 个推荐",
+    
+    "referral-your-link": "您的推荐链接",
+    "referral-share-facebook": "分享到 Facebook",
+    "referral-share-twitter": "分享到 Twitter",
+    "referral-share-linkedin": "分享到 LinkedIn",
+    "referral-share-email": "通过电子邮件分享",
+    
+    "referral-how-it-works": "如何运作",
+    "referral-step-one-title": "分享您的链接",
+    "referral-step-one-description": "将您的独特推荐链接分享给朋友",
+    "referral-step-two-title": "他们注册",
+    "referral-step-two-description": "您的朋友通过您的链接注册",
+    "referral-step-three-title": "你们都能获奖",
+    "referral-step-three-description": "当他们完成合格的操作时，您都能获得奖励",
+    
+    "referral-rewards-title": "奖励等级",
+    "referral-reward-one-title": "入门奖励",
+    "referral-reward-one-description": "当您推荐 5 个朋友时，获得奖励",
+    "referral-reward-two-title": "额外奖励",
+    "referral-reward-two-description": "当您推荐 10 个朋友时，获得奖励",
+    "referral-reward-three-title": "高级奖励",
+    "referral-reward-three-description": "当您推荐 20 个朋友时，获得奖励",
+    "referral-requires": "需要 {count} 个推荐"
+  }
+  

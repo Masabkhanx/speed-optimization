@@ -1,0 +1,40 @@
+{
+    "jobs-title": "Únete a Nuestro Equipo",
+    "jobs-description": "Explora oportunidades de carrera emocionantes y crece con nosotros",
+    
+    "jobs-department-engineering": "Ingeniería",
+    "jobs-department-marketing": "Marketing",
+    "jobs-department-design": "Diseño",
+    "jobs-department-hr": "Recursos Humanos",
+    
+    "jobs-position-frontend": "Desarrollador Frontend",
+    "jobs-position-frontend-description": "<p>Buscamos un desarrollador frontend con experiencia para unirse a nuestro equipo. Serás responsable de construir interfaces de usuario e implementar funciones que deleiten a nuestros clientes.</p>",
+    "jobs-position-frontend-requirement-1": "Más de 3 años de experiencia con React",
+    "jobs-position-frontend-requirement-2": "Sólidos conocimientos de TypeScript",
+    "jobs-position-frontend-requirement-3": "Experiencia con diseño responsivo",
+    
+    "jobs-position-backend": "Desarrollador Backend",
+    "jobs-position-backend-description": "<p>Únete a nuestro equipo backend para construir APIs y servicios escalables que impulsen nuestra plataforma.</p>",
+    "jobs-position-backend-requirement-1": "Experiencia con Node.js y Express",
+    "jobs-position-backend-requirement-2": "Conocimientos de diseño de bases de datos",
+    "jobs-position-backend-requirement-3": "Comprensión de la arquitectura de microservicios",
+    
+    "jobs-position-digital": "Especialista en Marketing Digital",
+    "jobs-position-digital-description": "<p>Necesitamos un especialista creativo en marketing digital para aumentar nuestra presencia en línea y adquirir nuevos clientes.</p>",
+    "jobs-position-digital-requirement-1": "Experiencia en marketing en redes sociales",
+    "jobs-position-digital-requirement-2": "Conocimiento de las mejores prácticas de SEO",
+    
+    "jobs-type-fulltime": "Tiempo completo",
+    "jobs-type-parttime": "Medio tiempo",
+    "jobs-type-contract": "Contrato",
+    "jobs-type-internship": "Pasantía",
+    
+    "jobs-location-remote": "Remoto",
+    "jobs-location-hybrid": "Híbrido",
+    "jobs-location-onsite": "Presencial",
+    
+    "jobs-apply-now": "Aplicar ahora",
+    "jobs-description-title": "Descripción del trabajo",
+    "jobs-requirements-title": "Requisitos"
+  }
+  

@@ -1,0 +1,34 @@
+{
+    "referral-main-title": "Programa de Referidos",
+    "referral-your-stats": "Tus Estadísticas de Referidos",
+    "referral-stats-description": "Sigue tu progreso y ganancias",
+    "referral-referred": "Referidos",
+    "referral-earned": "Ganado",
+    "referral-pending": "Pendiente",
+    "referral-available": "Disponible",
+    "referral-progress-text": "{current} de {needed} referidos para la siguiente recompensa",
+    
+    "referral-your-link": "Tu Enlace de Referido",
+    "referral-share-facebook": "Compartir en Facebook",
+    "referral-share-twitter": "Compartir en Twitter",
+    "referral-share-linkedin": "Compartir en LinkedIn",
+    "referral-share-email": "Compartir por Correo Electrónico",
+    
+    "referral-how-it-works": "Cómo Funciona",
+    "referral-step-one-title": "Comparte tu enlace",
+    "referral-step-one-description": "Comparte tu enlace único de referido con tus amigos",
+    "referral-step-two-title": "Ellos se registran",
+    "referral-step-two-description": "Tus amigos se registran usando tu enlace",
+    "referral-step-three-title": "Ambos ganan",
+    "referral-step-three-description": "Obtén recompensas cuando ellos completen acciones calificadas",
+    
+    "referral-rewards-title": "Niveles de Recompensas",
+    "referral-reward-one-title": "Recompensa Inicial",
+    "referral-reward-one-description": "Gana cuando refieras a 5 amigos",
+    "referral-reward-two-title": "Recompensa Adicional",
+    "referral-reward-two-description": "Gana cuando refieras a 10 amigos",
+    "referral-reward-three-title": "Recompensa Premium",
+    "referral-reward-three-description": "Gana cuando refieras a 20 amigos",
+    "referral-requires": "Requiere {count} referidos"
+  }
+  

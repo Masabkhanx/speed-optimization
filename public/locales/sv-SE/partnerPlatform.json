@@ -1,0 +1,60 @@
+{
+  "partnerPlatform-meta-title": "ESIM Partnerplattform | Utveckla ditt företag med eSIM-teknologi",
+  "partnerPlatform-meta-description": "Gå med i vår partnerplattform för att erbjuda sömlösa eSIM-lösningar till dina kunder med vårt kraftfulla API och globala nätverk för uppkoppling.",
+  
+  "partnerPlatform-hero-title": "Stärk ditt företag med eSIM-teknologi",
+  "partnerPlatform-hero-subtitle": "Gå med i vår globala partnerplattform och öppna nya intäktsmöjligheter med sömlösa uppkopplingslösningar",
+  "partnerPlatform-hero-primaryButton": "Bli Partner",
+  "partnerPlatform-hero-secondaryButton": "Begär Demo",
+  
+  "partnerPlatform-metrics-countries": "Länder",
+  "partnerPlatform-metrics-countries-description": "Global täckning med lokal uppkoppling",
+  "partnerPlatform-metrics-partners": "Partners",
+  "partnerPlatform-metrics-partners-description": "Växande nätverk över hela världen",
+  "partnerPlatform-metrics-sims": "Aktiverade eSIMs",
+  "partnerPlatform-metrics-sims-description": "Betrodda av miljoner användare",
+  "partnerPlatform-metrics-uptime": "Tillgänglighet",
+  "partnerPlatform-metrics-uptime-description": "Tillförlitlighet på företagsnivå",
+  
+  "partnerPlatform-overview-title": "Plattformsöversikt",
+  "partnerPlatform-overview-content": "<p>ESIM Partnerplattformen ger dig allt du behöver för att integrera eSIM-teknologi i ditt företag. Vårt omfattande API och våra hanteringsverktyg gör det möjligt för dig att erbjuda omedelbara uppkopplingslösningar till dina kunder världen över.</p><p>Oavsett om du är ett reseföretag, mobiloperatör eller teknikleverantör kan vår plattform hjälpa dig att utöka dina tjänster och skapa nya intäktsmöjligheter.</p>",
+  
+  "partnerPlatform-features-title": "Plattformsfunktioner",
+  "partnerPlatform-features-intro": "Vår plattform erbjuder kraftfulla verktyg för att hjälpa dig lyckas på eSIM-marknaden",
+  
+  "partnerPlatform-feature-api-title": "Utvecklarvänligt API",
+  "partnerPlatform-feature-api-description": "RESTful API med omfattande dokumentation för enkel integration",
+  "partnerPlatform-feature-analytics-title": "Analys i realtid",
+  "partnerPlatform-feature-analytics-description": "Detaljerade instrumentpaneler för att spåra användning, försäljning och prestanda",
+  "partnerPlatform-feature-security-title": "Säkerhet i företagsklass",
+  "partnerPlatform-feature-security-description": "Bankklassad kryptering och efterlevnad av globala dataskyddsstandarder",
+  "partnerPlatform-feature-global-title": "Global Täckning",
+  "partnerPlatform-feature-global-description": "Tillgång till eSIM-profiler i 100+ länder med lokala priser",
+  "partnerPlatform-feature-billing-title": "Flexibel Fakturering",
+  "partnerPlatform-feature-billing-description": "Flera betalningsalternativ och transparenta intäktsdelningsmodeller",
+  "partnerPlatform-feature-tools-title": "Marknadsföringsverktyg",
+  "partnerPlatform-feature-tools-description": "Färdiga marknadsföringsmaterial och kampanjstöd",
+  
+  "partnerPlatform-benefits-title": "Partnerförmåner",
+  "partnerPlatform-benefits-intro": "Genom att gå med i vårt partnerprogram får du tillgång till exklusiva förmåner utformade för att maximera din framgång",
+  
+  "partnerPlatform-benefit-revenue-title": "Intäktsdelning",
+  "partnerPlatform-benefit-revenue-description": "Konkurrenskraftig provisionsstruktur med månatliga utbetalningar",
+  "partnerPlatform-benefit-growth-title": "Tillväxtmöjligheter",
+  "partnerPlatform-benefit-growth-description": "Utöka dina tjänsteerbjudanden och din kundbas",
+  "partnerPlatform-benefit-support-title": "Dedikerad Support",
+  "partnerPlatform-benefit-support-description": "Teknisk och marknadsföringssupport från vårt partnerteam",
+  "partnerPlatform-benefit-launch-title": "Snabb Lansering",
+  "partnerPlatform-benefit-launch-description": "Gå live på några dagar med vår enkla integrationsprocess",
+  "partnerPlatform-benefit-resources-title": "Exklusiva Resurser",
+  "partnerPlatform-benefit-resources-description": "Tillgång till utbildning, dokumentation och försäljningsmaterial",
+  "partnerPlatform-benefit-network-title": "Partnernätverk",
+  "partnerPlatform-benefit-network-description": "Nätverka med andra partners och affärsmöjligheter",
+  
+  "partnerPlatform-integrations-title": "Sömlösa Integrationer",
+  "partnerPlatform-integrations-description": "Vår plattform fungerar med de verktyg du redan använder",
+  
+  "partnerPlatform-getstarted-title": "Redo att Komma Igång?",
+  "partnerPlatform-getstarted-content": "Gå med i vårt växande partnernätverk och börja erbjuda eSIM-lösningar idag",
+  "partnerPlatform-getstarted-button": "Registrera dig nu"
+}

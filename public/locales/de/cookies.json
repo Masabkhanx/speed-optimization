@@ -1,0 +1,25 @@
+{
+  "cookies-manage-title": "Cookie-Einstellungen verwalten",
+  "cookies-manage-description": "Hier kannst du festlegen, welche Arten von Cookies auf unserer Website aktiviert werden sollen.",
+
+  "cookies-necessary-title": "Notwendige Cookies",
+  "cookies-necessary-description": "Diese Cookies sind für das Funktionieren der Website erforderlich und können nicht deaktiviert werden.",
+
+  "cookies-functional-title": "Funktionale Cookies",
+  "cookies-functional-description": "Ermöglichen erweiterte Funktionen und Personalisierung, z. B. das Speichern von Einstellungen.",
+
+  "cookies-analytics-title": "Analyse-Cookies",
+  "cookies-analytics-description": "Helfen uns zu verstehen, wie Besucher unsere Website nutzen, um sie zu verbessern.",
+
+  "cookies-marketing-title": "Marketing-Cookies",
+  "cookies-marketing-description": "Werden verwendet, um Besucher über Websites hinweg zu verfolgen und relevante Werbung anzuzeigen.",
+
+  "cookies-save-preferences": "Einstellungen speichern",
+  "cookies-accept-all": "Alle akzeptieren",
+  "cookies-learn-more": "Mehr erfahren",
+
+  "cookies-preferences-saved": "Deine Cookie-Einstellungen wurden erfolgreich gespeichert.",
+  "cookies-current-settings": "Aktuelle Cookie-Einstellungen",
+  "cookies-enabled": "Aktiviert",
+  "cookies-disabled": "Deaktiviert"
+}

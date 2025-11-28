@@ -1,0 +1,39 @@
+{
+  "jobs-title": "Gia Nhập Đội Ngũ Của Chúng Tôi",
+  "jobs-description": "Khám phá các cơ hội nghề nghiệp thú vị và phát triển cùng chúng tôi",
+  
+  "jobs-department-engineering": "Kỹ Thuật",
+  "jobs-department-marketing": "Tiếp Thị",
+  "jobs-department-design": "Thiết Kế",
+  "jobs-department-hr": "Nhân Sự",
+  
+  "jobs-position-frontend": "Lập Trình Viên Frontend",
+  "jobs-position-frontend-description": "<p>Chúng tôi đang tìm kiếm một Lập Trình Viên Frontend có kinh nghiệm để gia nhập đội ngũ. Bạn sẽ chịu trách nhiệm xây dựng giao diện người dùng và triển khai các tính năng mang lại sự hài lòng cho khách hàng của chúng tôi.</p>",
+  "jobs-position-frontend-requirement-1": "Kinh nghiệm 3+ năm với React",
+  "jobs-position-frontend-requirement-2": "Kiến thức vững về TypeScript",
+  "jobs-position-frontend-requirement-3": "Kinh nghiệm thiết kế đáp ứng",
+  
+  "jobs-position-backend": "Lập Trình Viên Backend",
+  "jobs-position-backend-description": "<p>Gia nhập đội ngũ backend của chúng tôi để xây dựng các API và dịch vụ có thể mở rộng giúp nền tảng của chúng tôi hoạt động.</p>",
+  "jobs-position-backend-requirement-1": "Kinh nghiệm với Node.js và Express",
+  "jobs-position-backend-requirement-2": "Kiến thức về thiết kế cơ sở dữ liệu",
+  "jobs-position-backend-requirement-3": "Hiểu biết về kiến trúc microservices",
+  
+  "jobs-position-digital": "Chuyên Gia Marketing Số",
+  "jobs-position-digital-description": "<p>Chúng tôi cần một Chuyên Gia Marketing Số sáng tạo để giúp phát triển sự hiện diện trực tuyến và thu hút khách hàng mới.</p>",
+  "jobs-position-digital-requirement-1": "Kinh nghiệm marketing qua mạng xã hội",
+  "jobs-position-digital-requirement-2": "Kiến thức về các phương pháp SEO tốt nhất",
+  
+  "jobs-type-fulltime": "Toàn Thời Gian",
+  "jobs-type-parttime": "Bán Thời Gian",
+  "jobs-type-contract": "Hợp Đồng",
+  "jobs-type-internship": "Thực Tập",
+  
+  "jobs-location-remote": "Làm Việc Từ Xa",
+  "jobs-location-hybrid": "Kết Hợp",
+  "jobs-location-onsite": "Tại Chỗ",
+  
+  "jobs-apply-now": "Ứng Tuyển Ngay",
+  "jobs-description-title": "Mô Tả Công Việc",
+  "jobs-requirements-title": "Yêu Cầu"
+}

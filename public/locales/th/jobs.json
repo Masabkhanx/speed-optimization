@@ -1,0 +1,39 @@
+{
+  "jobs-title": "เข้าร่วมทีมของเรา",
+  "jobs-description": "สำรวจโอกาสทางอาชีพที่น่าตื่นเต้นและเติบโตไปกับเรา",
+  
+  "jobs-department-engineering": "วิศวกรรม",
+  "jobs-department-marketing": "การตลาด",
+  "jobs-department-design": "การออกแบบ",
+  "jobs-department-hr": "ทรัพยากรบุคคล",
+  
+  "jobs-position-frontend": "นักพัฒนา Frontend",
+  "jobs-position-frontend-description": "<p>เรากำลังมองหานักพัฒนา Frontend ที่มีประสบการณ์เข้าร่วมทีมของเรา คุณจะรับผิดชอบในการสร้างอินเทอร์เฟซผู้ใช้และดำเนินการฟีเจอร์ที่จะทำให้ลูกค้าของเราประทับใจ</p>",
+  "jobs-position-frontend-requirement-1": "ประสบการณ์ 3 ปีขึ้นไปกับ React",
+  "jobs-position-frontend-requirement-2": "ความรู้ที่แข็งแกร่งเกี่ยวกับ TypeScript",
+  "jobs-position-frontend-requirement-3": "ประสบการณ์กับการออกแบบที่ตอบสนองได้",
+  
+  "jobs-position-backend": "นักพัฒนา Backend",
+  "jobs-position-backend-description": "<p>เข้าร่วมทีม Backend ของเราเพื่อสร้าง API และบริการที่สามารถขยายได้ ซึ่งเป็นแรงขับเคลื่อนของแพลตฟอร์มของเรา</p>",
+  "jobs-position-backend-requirement-1": "ประสบการณ์กับ Node.js และ Express",
+  "jobs-position-backend-requirement-2": "ความรู้เกี่ยวกับการออกแบบฐานข้อมูล",
+  "jobs-position-backend-requirement-3": "ความเข้าใจในสถาปัตยกรรมไมโครเซอร์วิส",
+  
+  "jobs-position-digital": "ผู้เชี่ยวชาญด้านการตลาดดิจิทัล",
+  "jobs-position-digital-description": "<p>เราต้องการผู้เชี่ยวชาญด้านการตลาดดิจิทัลที่มีความคิดสร้างสรรค์เพื่อช่วยขยายการปรากฏตัวออนไลน์ของเราและหาลูกค้าใหม่</p>",
+  "jobs-position-digital-requirement-1": "ประสบการณ์ในการทำการตลาดผ่านโซเชียลมีเดีย",
+  "jobs-position-digital-requirement-2": "ความรู้เกี่ยวกับแนวทางที่ดีที่สุดของ SEO",
+  
+  "jobs-type-fulltime": "งานเต็มเวลา",
+  "jobs-type-parttime": "งานพาร์ทไทม์",
+  "jobs-type-contract": "สัญญาจ้าง",
+  "jobs-type-internship": "ฝึกงาน",
+  
+  "jobs-location-remote": "ทำงานจากระยะไกล",
+  "jobs-location-hybrid": "ทำงานแบบไฮบริด",
+  "jobs-location-onsite": "ทำงานที่สำนักงาน",
+  
+  "jobs-apply-now": "สมัครตอนนี้",
+  "jobs-description-title": "คำบรรยายงาน",
+  "jobs-requirements-title": "คุณสมบัติที่ต้องการ"
+}

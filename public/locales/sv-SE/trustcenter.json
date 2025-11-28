@@ -1,0 +1,23 @@
+{
+  "trustcenter-main-title": "Trust Center",
+  "trustcenter-one-title": "Dataskydd",
+  "trustcenter-one-description": "<p>Vi implementerar branschledande säkerhetsåtgärder för att skydda dina data...</p>",
+  "trustcenter-two-title": "Efterlevnad",
+  "trustcenter-two-description": "<p>Vårt efterlevnad av globala säkerhetsstandarder säkerställer att dina data hanteras ansvarsfullt...</p>",
+  "trustcenter-three-title": "Policys",
+  "trustcenter-three-description": "<p>Transparent dokumentation av våra säkerhetspraxis och procedurer...</p>",
+  "trustcenter-four-title": "Incidentrapportering",
+  "trustcenter-four-description": "<p>Vårt protokoll för att identifiera och svara på säkerhetsincidenter...</p>",
+  
+  "trustcenter-status-complete": "Helt implementerat",
+  "trustcenter-status-in-progress": "Pågående",
+  
+  "trustcenter-compliance-gdpr": "GDPR-kompatibel",
+  "trustcenter-compliance-soc2": "SOC 2 Type II",
+  "trustcenter-compliance-iso27001": "ISO 27001",
+  
+  "trustcenter-resources": "Resurser",
+  "trustcenter-doc-whitepaper": "Säkerhetsvitbok",
+  "trustcenter-doc-policy": "Sekretesspolicy",
+  "trustcenter-doc-faq": "Säkerhets-FAQ"
+}

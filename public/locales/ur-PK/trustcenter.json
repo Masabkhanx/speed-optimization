@@ -1,0 +1,23 @@
+{
+    "trustcenter-main-title": "ٹرسٹ سینٹر",
+    "trustcenter-one-title": "ڈیٹا پروٹیکشن",
+    "trustcenter-one-description": "<p>ہم آپ کے ڈیٹا کو محفوظ رکھنے کے لیے صنعت کی رہنمائی کرنے والی سیکیورٹی تدابیر کو نافذ کرتے ہیں...</p>",
+    "trustcenter-two-title": "کمپلا ئنس",
+    "trustcenter-two-description": "<p>ہماری عالمی سیکیورٹی معیاروں کی پیروی یہ یقینی بناتی ہے کہ آپ کا ڈیٹا ذمہ داری سے سنبھالا جائے...</p>",
+    "trustcenter-three-title": "پالیسیز",
+    "trustcenter-three-description": "<p>ہماری سیکیورٹی طریقوں اور طریقہ کار کی شفاف دستاویزات...</p>",
+    "trustcenter-four-title": "واقعہ رپورٹنگ",
+    "trustcenter-four-description": "<p>ہماری پروٹوکول سیکیورٹی واقعات کی نشاندہی کرنے اور ان پر ردعمل دینے کے لیے...</p>",
+    
+    "trustcenter-status-complete": "مکمل طور پر نافذ",
+    "trustcenter-status-in-progress": "جاری ہے",
+    
+    "trustcenter-compliance-gdpr": "GDPR کے مطابق",
+    "trustcenter-compliance-soc2": "SOC 2 قسم II",
+    "trustcenter-compliance-iso27001": "ISO 27001",
+    
+    "trustcenter-resources": "وسائل",
+    "trustcenter-doc-whitepaper": "سیکیورٹی وائٹ پیپر",
+    "trustcenter-doc-policy": "پرائیویسی پالیسی",
+    "trustcenter-doc-faq": "سیکیورٹی FAQ"
+}

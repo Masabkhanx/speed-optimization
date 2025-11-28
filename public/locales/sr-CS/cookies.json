@@ -1,0 +1,25 @@
+{
+  "cookies-manage-title": "Upravljanje postavkama kolačića",
+  "cookies-manage-description": "Ovde možete izabrati koje vrste kolačića želite da omogućite na našem veb-sajtu.",
+
+  "cookies-necessary-title": "Neophodni kolačići",
+  "cookies-necessary-description": "Ovi kolačići su neophodni za ispravno funkcionisanje sajta i ne mogu biti onemogućeni.",
+
+  "cookies-functional-title": "Funkcionalni kolačići",
+  "cookies-functional-description": "Omogućavaju dodatnu funkcionalnost i personalizaciju, kao što je pamćenje preferencija.",
+
+  "cookies-analytics-title": "Analitički kolačići",
+  "cookies-analytics-description": "Pomažu nam da razumemo kako posetioci koriste sajt radi poboljšanja performansi.",
+
+  "cookies-marketing-title": "Marketinški kolačići",
+  "cookies-marketing-description": "Koriste se za praćenje posetilaca na različitim sajtovima i isporuku relevantnih oglasa.",
+
+  "cookies-save-preferences": "Sačuvaj postavke",
+  "cookies-accept-all": "Prihvati sve",
+  "cookies-learn-more": "Saznaj više",
+
+  "cookies-preferences-saved": "Vaše postavke kolačića su uspešno sačuvane.",
+  "cookies-current-settings": "Trenutne postavke kolačića",
+  "cookies-enabled": "Omogućeno",
+  "cookies-disabled": "Onemogućeno"
+}

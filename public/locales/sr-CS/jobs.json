@@ -1,0 +1,39 @@
+{
+  "jobs-title": "Pridružite Se Našem Timu",
+  "jobs-description": "Istražite uzbudljive karijerne mogućnosti i rastite sa nama",
+  
+  "jobs-department-engineering": "Inženjering",
+  "jobs-department-marketing": "Marketing",
+  "jobs-department-design": "Dizajn",
+  "jobs-department-hr": "Ljudski Resursi",
+  
+  "jobs-position-frontend": "Frontend Developer",
+  "jobs-position-frontend-description": "<p>Tražimo iskusnog Frontend Developera da se pridruži našem timu. Bićete odgovorni za izradu korisničkih interfejsa i implementaciju funkcija koje će zadovoljiti naše korisnike.</p>",
+  "jobs-position-frontend-requirement-1": "3+ godine iskustva sa React-om",
+  "jobs-position-frontend-requirement-2": "Snažno znanje TypeScript-a",
+  "jobs-position-frontend-requirement-3": "Iskustvo sa responzivnim dizajnom",
+  
+  "jobs-position-backend": "Backend Developer",
+  "jobs-position-backend-description": "<p>Pridružite se našem backend timu da biste izgradili skalabilne API-je i usluge koje pokreću našu platformu.</p>",
+  "jobs-position-backend-requirement-1": "Iskustvo sa Node.js i Express-om",
+  "jobs-position-backend-requirement-2": "Znanje dizajna baza podataka",
+  "jobs-position-backend-requirement-3": "Razumevanje mikroservisne arhitekture",
+  
+  "jobs-position-digital": "Specijalista za Digitalni Marketing",
+  "jobs-position-digital-description": "<p>Potrebna nam je kreativna osoba za poziciju Specijalista za Digitalni Marketing kako bismo povećali našu online prisutnost i stekli nove korisnike.</p>",
+  "jobs-position-digital-requirement-1": "Iskustvo sa marketingom na društvenim mrežama",
+  "jobs-position-digital-requirement-2": "Znanje SEO najboljih praksi",
+  
+  "jobs-type-fulltime": "Puno radno vreme",
+  "jobs-type-parttime": "Polu radno vreme",
+  "jobs-type-contract": "Ugovor",
+  "jobs-type-internship": "Praksa",
+  
+  "jobs-location-remote": "Na daljinu",
+  "jobs-location-hybrid": "Hibridno",
+  "jobs-location-onsite": "Na lokaciji",
+  
+  "jobs-apply-now": "Prijavite se sada",
+  "jobs-description-title": "Opis Posla",
+  "jobs-requirements-title": "Zahtevi"
+}

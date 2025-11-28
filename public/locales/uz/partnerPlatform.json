@@ -1,0 +1,60 @@
+{
+  "partnerPlatform-meta-title": "ESIM Hamkor Platformasi | eSIM Texnologiyasi Bilan Biznesingizni Kengaytiring",
+  "partnerPlatform-meta-description": "Bizning kuchli API va global ulanish tarmog'imiz bilan mijozlaringizga muammosiz eSIM echimlarini taklif qilish uchun hamkor platformamizga qo'shiling.",
+  
+  "partnerPlatform-hero-title": "Biznesingizni eSIM Texnologiyasi Bilan Kuchlantiring",
+  "partnerPlatform-hero-subtitle": "Global hamkor platformamizga qo'shiling va muammosiz ulanish echimlari bilan yangi daromad oqimlarini oching",
+  "partnerPlatform-hero-primaryButton": "Hamkor Bo'ling",
+  "partnerPlatform-hero-secondaryButton": "Demo So'rang",
+  
+  "partnerPlatform-metrics-countries": "Mamlakatlar",
+  "partnerPlatform-metrics-countries-description": "Mahalliy ulanish bilan global qamrov",
+  "partnerPlatform-metrics-partners": "Hamkorlar",
+  "partnerPlatform-metrics-partners-description": "Dunyo bo'ylab kengayib borayotgan tarmoq",
+  "partnerPlatform-metrics-sims": "Faollashtirilgan eSIMlar",
+  "partnerPlatform-metrics-sims-description": "Millionlab foydalanuvchilar tomonidan ishonchli",
+  "partnerPlatform-metrics-uptime": "Ishonchlilik",
+  "partnerPlatform-metrics-uptime-description": "Korxona darajasidagi ishonchlilik",
+  
+  "partnerPlatform-overview-title": "Platforma Umumiy Ko'rinishi",
+  "partnerPlatform-overview-content": "<p>ESIM Hamkor Platformasi biznesingizga eSIM texnologiyasini integratsiya qilish uchun zarur bo'lgan barcha narsalarni taqdim etadi. Bizning keng qamrovli API va boshqaruv vositalarimiz sizga butun dunyo bo'ylab mijozlaringizga tezkor ulanish echimlarini taqdim etish imkonini beradi.</p><p>Sayohat kompaniyasi, mobil operator yoki texnologiya taqdimotchisi bo'lasizmi, bizning platformamiz sizning xizmat ko'rsatish imkoniyatlaringizni kengaytirishga va yangi daromad oqimlarini yaratishga yordam beradi.</p>",
+  
+  "partnerPlatform-features-title": "Platforma Xususiyatlari",
+  "partnerPlatform-features-intro": "Bizning platformamiz sizga eSIM bozorida muvaffaqiyatga erishish uchun kuchli vositalarni taqdim etadi",
+  
+  "partnerPlatform-feature-api-title": "Dasturchi Do'st API",
+  "partnerPlatform-feature-api-description": "Oson integratsiya uchun batafsil hujjatlar bilan RESTful API",
+  "partnerPlatform-feature-analytics-title": "Real-Vaqt Analitika",
+  "partnerPlatform-feature-analytics-description": "Foydalanish, sotuvlar va ish faoliyatini kuzatish uchun batafsil boshqaruv paneli",
+  "partnerPlatform-feature-security-title": "Korxona Securiti",
+  "partnerPlatform-feature-security-description": "Bank darajasidagi shifrlash va global ma'lumotlarni himoya qilish standartlariga rioya qilish",
+  "partnerPlatform-feature-global-title": "Global Qamrov",
+  "partnerPlatform-feature-global-description": "100+ mamlakatda eSIM profillariga kirish va mahalliy narxlash",
+  "partnerPlatform-feature-billing-title": "Moslashuvchan Hisob-kitob",
+  "partnerPlatform-feature-billing-description": "Bir nechta to'lov variantlari va oshkora daromadni taqsimlash modellari",
+  "partnerPlatform-feature-tools-title": "Marketing Vositalari",
+  "partnerPlatform-feature-tools-description": "Yaratilgan marketing materiallari va kampaniya qo'llab-quvvatlash",
+  
+  "partnerPlatform-benefits-title": "Hamkorlar Foydalari",
+  "partnerPlatform-benefits-intro": "Bizning hamkorlar dasturiga qo'shiling, maxsus foydalar olish va muvaffaqiyatga erishish imkoniyatlari",
+  
+  "partnerPlatform-benefit-revenue-title": "Daromad Taqsimlash",
+  "partnerPlatform-benefit-revenue-description": "Oylik to'lovlar bilan raqobatbardosh komissiya tuzilmasi",
+  "partnerPlatform-benefit-growth-title": "Rivojlanish Imkoniyatlari",
+"partnerPlatform-benefit-growth-description": "Xizmatlar taklifini kengaytirish va mijozlar bazasini oshirish",
+"partnerPlatform-benefit-support-title": "Maxsus Yordam",
+"partnerPlatform-benefit-support-description": "Texnik va marketing yordamiga ega bo'ling",
+"partnerPlatform-benefit-launch-title": "Tezda Ishga Tushirish",
+"partnerPlatform-benefit-launch-description": "Oson integratsiya jarayoni orqali bir necha kun ichida jonlantirish",
+"partnerPlatform-benefit-resources-title": "Maxsus Resurslar",
+"partnerPlatform-benefit-resources-description": "Ta'lim, hujjatlar va sotuv materiallariga kirish",
+"partnerPlatform-benefit-network-title": "Hamkorlar Tarmog'i",
+"partnerPlatform-benefit-network-description": "Boshqa hamkorlar va biznes imkoniyatlari bilan bog'laning",
+
+"partnerPlatform-integrations-title": "Muammosiz Integratsiya",
+"partnerPlatform-integrations-description": "Bizning platformamiz siz foydalanayotgan vositalar bilan ishlaydi",
+
+"partnerPlatform-getstarted-title": "Boshlashga Tayyormisiz?",
+"partnerPlatform-getstarted-content": "Bizning kengayib borayotgan hamkorlar tarmog'imizga qo'shiling va bugun eSIM echimlarini taqdim etishni boshlang",
+"partnerPlatform-getstarted-button": "Hozir Ro'yxatdan O'tish"
+}

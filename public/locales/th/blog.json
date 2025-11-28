@@ -1,0 +1,25 @@
+{
+  "blog-main-title": "บล็อก",
+  "blog-featured-title": "แนะนำสถาปัตยกรรมแพลตฟอร์มใหม่ของเรา",
+  "blog-featured-excerpt": "เรียนรู้เกี่ยวกับนวัตกรรมทางเทคนิคที่ขับเคลื่อนแพลตฟอร์มยุคใหม่ของเราและประโยชน์ที่ลูกค้าจะได้รับ",
+  "blog-post-one-title": "อัปเดตผลิตภัณฑ์: หมายเหตุการเปิดตัวไตรมาส 2 ปี 2023",
+  "blog-post-one-excerpt": "ค้นพบฟีเจอร์ใหม่และการปรับปรุงทั้งหมดที่เราเปิดตัวในไตรมาสนี้",
+  "blog-post-two-title": "ประกาศรอบการระดมทุน Series A",
+  "blog-post-two-excerpt": "เรารู้สึกตื่นเต้นที่จะแชร์ข่าวเกี่ยวกับการระดมทุนล่าสุดของเราและความหมายที่มีต่อลูกค้า",
+  
+  "blog-category-all": "บทความทั้งหมด",
+  "blog-category-engineering": "วิศวกรรม",
+  "blog-category-product": "ผลิตภัณฑ์",
+  "blog-category-company": "บริษัท",
+  
+  "blog-author-john": "จอห์น โด",
+  "blog-author-sarah": "ซาร่าห์ สมิธ",
+  "blog-author-mike": "ไมค์ จอห์นสัน",
+  
+  "min read": "นาทีในการอ่าน",
+  "search-placeholder": "ค้นหาบทความ...",
+  "newsletter-title": "สมัครรับจดหมายข่าวของเรา",
+  "newsletter-description": "รับโพสต์ล่าสุดส่งตรงถึงกล่องจดหมายของคุณ",
+  "email-placeholder": "ที่อยู่อีเมลของคุณ",
+  "subscribe-button": "สมัครรับข่าวสาร"
+}

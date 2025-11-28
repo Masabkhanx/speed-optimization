@@ -1,0 +1,304 @@
+import { Routes } from '@/config/routes';
+import { PaymentGateway } from '@/types';
+
+export const siteSettings = {
+  name: 'PickBazar',
+  description: '',
+  logo: {
+    url: '/logo.svg',
+    alt: 'PickBazar',
+    href: '/grocery',
+    width: 128,
+    height: 40,
+  },
+  defaultLanguage: 'en',
+  currencyCode: 'USD',
+  product: {
+    placeholderImage: '/product-placeholder.svg',
+    cardMaps: {
+      grocery: 'Krypton',
+      furniture: 'Radon',
+      bag: 'Oganesson',
+      makeup: 'Neon',
+      book: 'Xenon',
+      medicine: 'Helium',
+      default: 'Argon',
+    },
+  },
+  authorizedLinks: [
+    { href: Routes.profile, label: 'auth-menu-profile' },
+    { href: Routes.orders, label: 'auth-menu-my-orders' },
+    { href: Routes.myEsims, label: 'text-my-esims' },
+    { href: Routes.wishlists, label: 'profile-sidebar-my-wishlist' },
+    { href: Routes.checkout, label: 'auth-menu-checkout' },
+  ],
+  authorizedLinksMobile: [
+    { href: Routes.profile, label: 'auth-menu-profile' },
+    { href: Routes.notifyLogs, label: 'profile-sidebar-notifications' },
+    { href: Routes.orders, label: 'auth-menu-my-orders' },
+    { href: Routes.myEsims, label: 'text-my-esims' },
+    { href: Routes.cards, label: 'profile-sidebar-my-cards' },
+    { href: Routes.wishlists, label: 'profile-sidebar-my-wishlist' },
+    { href: Routes.questions, label: 'profile-sidebar-my-questions' },
+    { href: Routes.refunds, label: 'text-my-refunds' },
+    { href: Routes.reports, label: 'profile-sidebar-my-reports' },
+    { href: Routes.checkout, label: 'auth-menu-checkout' },
+    { href: Routes.changePassword, label: 'profile-sidebar-password' },
+  ],
+  dashboardSidebarMenu: [
+    {
+      href: Routes.profile,
+      label: 'profile-sidebar-profile',
+    },
+    {
+      href: Routes.changePassword,
+      label: 'profile-sidebar-password',
+    },
+    {
+      href: Routes.notifyLogs,
+      label: 'profile-sidebar-notifications',
+    },
+    {
+      href: Routes.cards,
+      label: 'profile-sidebar-my-cards',
+      // MultiPayment: Make it dynamic or from mapper
+      cardsPayment: [PaymentGateway.STRIPE],
+    },
+    {
+      href: Routes.orders,
+      label: 'profile-sidebar-orders',
+    },
+    {
+      href: Routes.downloads,
+      label: 'profile-sidebar-downloads',
+    },
+    {
+      href: Routes.wishlists,
+      label: 'profile-sidebar-my-wishlist',
+    },
+    {
+      href: Routes.questions,
+      label: 'profile-sidebar-my-questions',
+    },
+    {
+      href: Routes.refunds,
+      label: 'text-my-refunds',
+    },
+    {
+      href: Routes.reports,
+      label: 'profile-sidebar-my-reports',
+    },
+    {
+      href: Routes.help,
+      label: 'profile-sidebar-help',
+    },
+    {
+      href: Routes.logout,
+      label: 'profile-sidebar-logout',
+    },
+  ],
+  sellingAdvertisement: {
+    image: {
+      src: '/selling.png',
+      alt: 'Selling Advertisement',
+    },
+  },
+  cta: {
+    mockup_img_src: '/mockup-img.png',
+    play_store_link: '/',
+    app_store_link: '/',
+  },
+  headerLinks: [
+    { href: Routes.shops, icon: null, label: 'nav-menu-shops' },
+    // { href: Routes.coupons, icon: null, label: 'nav-menu-offer' },
+    // { href: Routes.contactUs, label: 'nav-menu-contact' },
+    // {
+    //   href: Routes.becomeSeller,
+    //   label: 'Become a seller',
+    // },
+    // { href: Routes.flashSale, label: 'nav-menu-flash-sale' },
+    // { href: Routes.manufacturers, label: 'text-manufacturers' },
+    // { href: Routes.authors, label: 'text-authors' },
+    // { href: Routes.help, label: 'nav-menu-faq' },
+    // { href: Routes.terms, label: 'nav-menu-terms' },
+    // { href: Routes.customerRefundPolicies, label: 'nav-menu-refund-policy' },
+    // {
+    //   href: Routes.vendorRefundPolicies,
+    //   label: 'nav-menu-vendor-refund-policy',
+    // },
+  ],
+  partnerUsLinks: [
+    {
+      name: 'esim-partner-platform',
+      href: Routes.help,
+    },
+    { href: Routes.flashSale, label: 'nav-menu-flash-sale' },
+    { href: Routes.manufacturers, label: 'text-manufacturers' },
+    { href: Routes.authors, label: 'text-authors' },
+    { href: Routes.help, label: 'nav-menu-faq' },
+    { href: Routes.terms, label: 'nav-menu-terms' },
+    { href: Routes.customerRefundPolicies, label: 'nav-menu-refund-policy' },
+    {
+      name: 'api-partner',
+      href: Routes.vendorRefundPolicies,
+      label: 'nav-menu-vendor-refund-policy',
+    },
+  ],
+  aboutUsLinks: [
+    {
+      name: 'about-esim',
+      href: Routes?.aboutUs,
+    },
+    {
+      name: 'our-values',
+      href: Routes.ourValues,
+    },
+    {
+      name: 'impact',
+      href: Routes.Impact,
+    },
+  ],
+  moreInfoLinks: [
+    {
+      name: 'help-center',
+      href: Routes?.help,
+    },
+    {
+      name: 'trust-center',
+      href: Routes.trustcenter,
+    },
+    {
+      name: 'contact-us',
+      href: Routes.contactUs,
+    },
+    {
+      name: 'blog',
+      href: Routes.blogs,
+    },
+    {
+      name: 'referral',
+      href: Routes.referral,
+    },
+    {
+      name: 'manage-cookies',
+      href: Routes.managecookies,
+    },
+  ],
+  footer: {
+    // copyright: {
+    //   name: 'RedQ, Inc',
+    //   href: 'https://redq.io/',
+    // },
+    // address: '2429 River Drive, Suite 35 Cottonhall, CA 2296 United Kingdom',
+    // email: 'dummy@dummy.com',
+    // phone: '+1 256-698-0694',
+    menus: [
+      {
+        title: 'partner-with-us',
+        links: [
+          {
+            name: 'esim-partner-platform',
+            href: Routes.partnerplatform,
+          },
+          {
+            name: 'api-partner',
+            href: Routes.apipartnerpage,
+          }
+        ],
+      },
+      {
+        title: 'about-us',
+        links: [
+          {
+            name: 'about-esim',
+            href: Routes?.aboutUs,
+          },
+          {
+            name: 'our-values',
+            href: Routes.ourValues,
+          },
+          {
+            name: 'impact',
+            href: Routes.Impact,
+          },
+           {
+            name: 'supported-devices',
+            href: Routes.supportedDevices,
+          },
+          {
+            name: 'privacy-policy',
+            href: Routes.privacy,
+          },
+          {
+            name: 'terms-conditions',
+            href: Routes.terms,
+          }
+        ],
+      },
+      {
+        title: 'more-info',
+        links: [
+          {
+            name: 'help-center',
+            href: Routes?.help,
+          },
+          {
+            name: 'trust-center',
+            href: Routes.trustcenter,
+          },
+          {
+            name: 'contact-us',
+            href: Routes.contactUs,
+          },
+          {
+            name: 'blog',
+            href: Routes.blogs,
+          },
+          {
+            name: 'referral',
+            href: Routes.referral,
+          },
+          {
+            name: 'manage-cookies',
+            href: Routes.managecookies,
+          },
+        ],
+      },
+      {
+        title: 'esim-careers',
+        links: [
+          {
+            name: 'working-esim',
+            href: Routes?.workingatesim,
+          },
+          {
+            name: 'job-vacancies',
+            href: Routes.jobs,
+          },
+        ],
+      },
+    ],
+    // payment_methods: [
+    //   {
+    //     img: '/payment/master.png',
+    //     url: '/',
+    //   },
+    //   {
+    //     img: '/payment/skrill.png',
+    //     url: '/',
+    //   },
+    //   {
+    //     img: '/payment/paypal.png',
+    //     url: '/',
+    //   },
+    //   {
+    //     img: '/payment/visa.png',
+    //     url: '/',
+    //   },
+    //   {
+    //     img: '/payment/discover.png',
+    //     url: '/',
+    //   },
+    // ],
+  },
+};

@@ -1,0 +1,60 @@
+{
+  "partnerPlatform-meta-title": "ESIM Partner Platformu | eSIM Teknolojisi ile İşinizi Büyütün",
+  "partnerPlatform-meta-description": "Güçlü API'miz ve küresel bağlantı ağı ile müşterilerinize sorunsuz eSIM çözümleri sunmak için partner platformumuza katılın.",
+  
+  "partnerPlatform-hero-title": "İşinizi eSIM Teknolojisi ile Güçlendirin",
+  "partnerPlatform-hero-subtitle": "Küresel partner platformumuza katılın ve sorunsuz bağlantı çözümleriyle yeni gelir akışları açın",
+  "partnerPlatform-hero-primaryButton": "Partner Olun",
+  "partnerPlatform-hero-secondaryButton": "Demo Talep Edin",
+  
+  "partnerPlatform-metrics-countries": "Ülkeler",
+  "partnerPlatform-metrics-countries-description": "Yerel bağlantı ile küresel kapsama",
+  "partnerPlatform-metrics-partners": "Partnerler",
+  "partnerPlatform-metrics-partners-description": "Dünya çapında büyüyen ağ",
+  "partnerPlatform-metrics-sims": "Aktif eSIM'ler",
+  "partnerPlatform-metrics-sims-description": "Milyonlarca kullanıcı tarafından güvenilen",
+  "partnerPlatform-metrics-uptime": "Çalışma Süresi",
+  "partnerPlatform-metrics-uptime-description": "Kurumsal düzeyde güvenilirlik",
+  
+  "partnerPlatform-overview-title": "Platform Genel Bakış",
+  "partnerPlatform-overview-content": "<p>ESIM Partner Platformu, eSIM teknolojisini işinize entegre etmek için ihtiyacınız olan her şeyi sunar. Kapsamlı API'miz ve yönetim araçlarımız, dünya çapındaki müşterilerinize anında bağlantı çözümleri sunmanıza olanak tanır.</p><p>İster bir seyahat şirketi, mobil operatör veya teknoloji sağlayıcısı olun, platformumuz hizmet tekliflerinizi genişletmenize ve yeni gelir akışları yaratmanıza yardımcı olabilir.</p>",
+  
+  "partnerPlatform-features-title": "Platform Özellikleri",
+  "partnerPlatform-features-intro": "Platformumuz, eSIM pazarında başarılı olmanız için güçlü araçlar sunuyor",
+  
+  "partnerPlatform-feature-api-title": "Geliştirici Dostu API",
+  "partnerPlatform-feature-api-description": "Kolay entegrasyon için kapsamlı dökümantasyona sahip RESTful API",
+  "partnerPlatform-feature-analytics-title": "Gerçek Zamanlı Analitik",
+  "partnerPlatform-feature-analytics-description": "Kullanım, satış ve performans metriklerini takip etmek için detaylı panolar",
+  "partnerPlatform-feature-security-title": "Kurumsal Güvenlik",
+  "partnerPlatform-feature-security-description": "Banka seviyesinde şifreleme ve küresel veri koruma standartlarına uyum",
+  "partnerPlatform-feature-global-title": "Küresel Kapsama",
+  "partnerPlatform-feature-global-description": "100+ ülkede yerel fiyatlarla eSIM profillerine erişim",
+  "partnerPlatform-feature-billing-title": "Esnek Faturalama",
+  "partnerPlatform-feature-billing-description": "Birçok ödeme seçeneği ve şeffaf gelir paylaşım modelleri",
+  "partnerPlatform-feature-tools-title": "Pazarlama Araç Kiti",
+  "partnerPlatform-feature-tools-description": "Hazır pazarlama materyalleri ve kampanya desteği",
+  
+  "partnerPlatform-benefits-title": "Partner Yararları",
+  "partnerPlatform-benefits-intro": "Partner programımıza katılarak başarınızı maksimize etmek için tasarlanmış özel yararlara erişim sağlayın",
+  
+  "partnerPlatform-benefit-revenue-title": "Gelir Paylaşımı",
+  "partnerPlatform-benefit-revenue-description": "Aylık ödemelerle rekabetçi komisyon yapısı",
+  "partnerPlatform-benefit-growth-title": "Büyüme Fırsatları",
+  "partnerPlatform-benefit-growth-description": "Hizmet tekliflerinizi ve müşteri tabanınızı genişletin",
+  "partnerPlatform-benefit-support-title": "Özel Destek",
+  "partnerPlatform-benefit-support-description": "Partner ekibimizden teknik ve pazarlama desteği",
+  "partnerPlatform-benefit-launch-title": "Hızlı Başlangıç",
+  "partnerPlatform-benefit-launch-description": "Kolay entegrasyon süreciyle birkaç gün içinde canlıya geçin",
+  "partnerPlatform-benefit-resources-title": "Özel Kaynaklar",
+  "partnerPlatform-benefit-resources-description": "Eğitim, dökümantasyon ve satış materyallerine erişim",
+  "partnerPlatform-benefit-network-title": "Partner Ağı",
+  "partnerPlatform-benefit-network-description": "Diğer partnerler ve iş fırsatları ile bağlantı kurun",
+  
+  "partnerPlatform-integrations-title": "Sorunsuz Entegrasyonlar",
+  "partnerPlatform-integrations-description": "Platformumuz, zaten kullandığınız araçlarla uyumludur",
+  
+  "partnerPlatform-getstarted-title": "Başlamaya Hazır Mısınız?",
+  "partnerPlatform-getstarted-content": "Büyüyen partner ağımıza katılın ve bugün eSIM çözümleri sunmaya başlayın",
+  "partnerPlatform-getstarted-button": "Hemen Kayıt Ol"
+}

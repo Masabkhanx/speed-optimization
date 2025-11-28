@@ -1,0 +1,23 @@
+{
+    "trustcenter-main-title": "Ishonch Markazi",
+    "trustcenter-one-title": "Ma'lumotlarni Himoya qilish",
+    "trustcenter-one-description": "<p>Biz sizning ma'lumotlaringizni himoya qilish uchun sohadagi eng yaxshi xavfsizlik choralarini joriy qilamiz...</p>",
+    "trustcenter-two-title": "Muvofiqlik",
+    "trustcenter-two-description": "<p>Global xavfsizlik standartlariga rioya qilish bizning ma'lumotlaringizni mas'uliyatli tarzda boshqarilishini ta'minlaydi...</p>",
+    "trustcenter-three-title": "Siyosatlar",
+    "trustcenter-three-description": "<p>Xavfsizlik amaliyotlari va jarayonlarimizni shaffof hujjatlashtirish...</p>",
+    "trustcenter-four-title": "Voqealarni Hisobot Qilish",
+    "trustcenter-four-description": "<p>Xavfsizlik voqealarini aniqlash va ularga javob berish bo'yicha protokollarimiz...</p>",
+    
+    "trustcenter-status-complete": "To'liq Joriy Qilingan",
+    "trustcenter-status-in-progress": "Jarayonda",
+    
+    "trustcenter-compliance-gdpr": "GDPRga Muvofiq",
+    "trustcenter-compliance-soc2": "SOC 2 II turi",
+    "trustcenter-compliance-iso27001": "ISO 27001",
+    
+    "trustcenter-resources": "Resurslar",
+    "trustcenter-doc-whitepaper": "Xavfsizlik Bo'yicha Whitepaper",
+    "trustcenter-doc-policy": "Maxfiylik Siyosati",
+    "trustcenter-doc-faq": "Xavfsizlik FAQ"
+}

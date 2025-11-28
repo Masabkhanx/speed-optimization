@@ -1,0 +1,23 @@
+{
+  "trustcenter-main-title": "ศูนย์ความน่าเชื่อถือ",
+  "trustcenter-one-title": "การปกป้องข้อมูล",
+  "trustcenter-one-description": "<p>เรานำมาตรการความปลอดภัยระดับอุตสาหกรรมมาใช้เพื่อปกป้องข้อมูลของคุณ...</p>",
+  "trustcenter-two-title": "การปฏิบัติตามข้อกำหนด",
+  "trustcenter-two-description": "<p>การปฏิบัติตามมาตรฐานความปลอดภัยระดับโลกของเราทำให้มั่นใจได้ว่าข้อมูลของคุณได้รับการจัดการอย่างมีความรับผิดชอบ...</p>",
+  "trustcenter-three-title": "นโยบาย",
+  "trustcenter-three-description": "<p>เอกสารที่โปร่งใสเกี่ยวกับแนวทางปฏิบัติและกระบวนการด้านความปลอดภัยของเรา...</p>",
+  "trustcenter-four-title": "การรายงานเหตุการณ์",
+  "trustcenter-four-description": "<p>โปรโตคอลของเราสำหรับการระบุและตอบสนองต่อเหตุการณ์ด้านความปลอดภัย...</p>",
+  
+  "trustcenter-status-complete": "ดำเนินการครบถ้วน",
+  "trustcenter-status-in-progress": "กำลังดำเนินการ",
+  
+  "trustcenter-compliance-gdpr": "ปฏิบัติตาม GDPR",
+  "trustcenter-compliance-soc2": "SOC 2 Type II",
+  "trustcenter-compliance-iso27001": "ISO 27001",
+  
+  "trustcenter-resources": "แหล่งข้อมูล",
+  "trustcenter-doc-whitepaper": "เอกสารข้อมูลด้านความปลอดภัย",
+  "trustcenter-doc-policy": "นโยบายความเป็นส่วนตัว",
+  "trustcenter-doc-faq": "คำถามที่พบบ่อยเกี่ยวกับความปลอดภัย"
+}

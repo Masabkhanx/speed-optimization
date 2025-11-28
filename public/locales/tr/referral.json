@@ -1,0 +1,33 @@
+{
+    "referral-main-title": "Referans Programı",
+    "referral-your-stats": "Referans İstatistikleriniz",
+    "referral-stats-description": "İlerlemenizi ve kazançlarınızı takip edin",
+    "referral-referred": "Referans Verilen",
+    "referral-earned": "Kazançlar",
+    "referral-pending": "Beklemede",
+    "referral-available": "Mevcut",
+    "referral-progress-text": "{current} / {needed} referans ile bir sonraki ödüle ulaşın",
+    
+    "referral-your-link": "Referans Linkiniz",
+    "referral-share-facebook": "Facebook'ta Paylaş",
+    "referral-share-twitter": "Twitter'da Paylaş",
+    "referral-share-linkedin": "LinkedIn'de Paylaş",
+    "referral-share-email": "E-posta ile Paylaş",
+    
+    "referral-how-it-works": "Nasıl Çalışır",
+    "referral-step-one-title": "Linkinizi Paylaşın",
+    "referral-step-one-description": "Eşsiz referans linkinizi arkadaşlarınızla paylaşın",
+    "referral-step-two-title": "Kaydolurlar",
+    "referral-step-two-description": "Arkadaşlarınız, linkinizle kaydolur",
+    "referral-step-three-title": "Herkes Kazanır",
+    "referral-step-three-description": "Arkadaşlarınız gerekli işlemleri tamamladığında ödüllerinizi kazanın",
+    
+    "referral-rewards-title": "Ödül Seviyeleri",
+    "referral-reward-one-title": "Başlangıç Ödülü",
+    "referral-reward-one-description": "5 arkadaş referans verdiğinizde kazanın",
+    "referral-reward-two-title": "Bonus Ödülü",
+    "referral-reward-two-description": "10 arkadaş referans verdiğinizde kazanın",
+    "referral-reward-three-title": "Premium Ödülü",
+    "referral-reward-three-description": "20 arkadaş referans verdiğinizde kazanın",
+    "referral-requires": "{count} referans gerektirir"
+}

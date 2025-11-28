@@ -1,0 +1,25 @@
+{
+  "cookies-manage-title": "จัดการการตั้งค่าคุกกี้",
+  "cookies-manage-description": "ที่นี่คุณสามารถเลือกประเภทของคุกกี้ที่คุณต้องการอนุญาตในเว็บไซต์ของเราได้",
+
+  "cookies-necessary-title": "คุกกี้ที่จำเป็น",
+  "cookies-necessary-description": "คุกกี้เหล่านี้จำเป็นสำหรับการทำงานของเว็บไซต์และไม่สามารถปิดการใช้งานได้",
+
+  "cookies-functional-title": "คุกกี้ที่ใช้งานได้",
+  "cookies-functional-description": "เปิดใช้งานฟังก์ชันเพิ่มเติมและการปรับแต่ง เช่น การจดจำการตั้งค่าของคุณ",
+
+  "cookies-analytics-title": "คุกกี้สำหรับการวิเคราะห์",
+  "cookies-analytics-description": "ช่วยเราเข้าใจวิธีที่ผู้เข้าชมใช้งานเว็บไซต์เพื่อปรับปรุงประสิทธิภาพ",
+
+  "cookies-marketing-title": "คุกกี้สำหรับการตลาด",
+  "cookies-marketing-description": "ใช้เพื่อการติดตามผู้เข้าชมข้ามเว็บไซต์และแสดงโฆษณาที่เกี่ยวข้อง",
+
+  "cookies-save-preferences": "บันทึกการตั้งค่า",
+  "cookies-accept-all": "ยอมรับทั้งหมด",
+  "cookies-learn-more": "เรียนรู้เพิ่มเติม",
+
+  "cookies-preferences-saved": "การตั้งค่าคุกกี้ของคุณได้รับการบันทึกเรียบร้อยแล้ว",
+  "cookies-current-settings": "การตั้งค่าคุกกี้ปัจจุบัน",
+  "cookies-enabled": "เปิดใช้งาน",
+  "cookies-disabled": "ปิดการใช้งาน"
+}
